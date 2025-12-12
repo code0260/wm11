@@ -1,0 +1,130 @@
+{
+  "categories": [
+    {
+      "name_en": "Passenger Elevators",
+      "name_ar": "مصاعد الركاب",
+      "slug": "passenger-elevators",
+      "image": "passenger-elevators.jpg"
+    },
+    {
+      "name_en": "Freight Elevators",
+      "name_ar": "مصاعد البضائع",
+      "slug": "freight-elevators",
+      "image": "freight-elevators.jpg"
+    },
+    {
+      "name_en": "Home Elevators",
+      "name_ar": "مصاعد منزلية",
+      "slug": "home-elevators",
+      "image": "home-elevators.jpg"
+    },
+    {
+      "name_en": "Hospital Elevators",
+      "name_ar": "مصاعد المستشفيات",
+      "slug": "hospital-elevators",
+      "image": "hospital-elevators.jpg"
+    },
+    {
+      "name_en": "Service Elevators",
+      "name_ar": "مصاعد الخدمة",
+      "slug": "service-elevators",
+      "image": "service-elevators.jpg"
+    }
+  ],
+  "brands": [
+    {
+      "name_en": "Otis",
+      "name_ar": "أوتيس",
+      "slug": "otis",
+      "image": "otis-logo.png"
+    },
+    {
+      "name_en": "Schindler",
+      "name_ar": "شيندلر",
+      "slug": "schindler",
+      "image": "schindler-logo.png"
+    },
+    {
+      "name_en": "Kone",
+      "name_ar": "كوني",
+      "slug": "kone",
+      "image": "kone-logo.png"
+    },
+    {
+      "name_en": "Thyssenkrupp",
+      "name_ar": "ثايسن كروب",
+      "slug": "thyssenkrupp",
+      "image": "thyssenkrupp-logo.png"
+    },
+    {
+      "name_en": "Mitsubishi",
+      "name_ar": "ميتسوبيشي",
+      "slug": "mitsubishi",
+      "image": "mitsubishi-logo.png"
+    }
+  ],
+  "products": [
+    {
+      "name_en": "Gen2 Elevator",
+      "name_ar": "مصعد Gen2",
+      "slug": "gen2-elevator",
+      "tagline_en": "Modern and efficient elevator solution",
+      "tagline_ar": "حل مصعدي حديث وفعال",
+      "overview_en": "The Gen2 elevator combines cutting-edge technology with energy efficiency. Featuring a gearless machine room-less design, it offers smooth operation and reduced maintenance requirements. Perfect for mid to high-rise buildings.",
+      "overview_ar": "يجمع مصعد Gen2 بين التكنولوجيا المتطورة وكفاءة الطاقة. يتميز بتصميم بدون غرفة ماكينة بدون تروس، ويوفر تشغيلاً سلساً ومتطلبات صيانة منخفضة. مثالي للمباني متوسطة وعالية الارتفاع.",
+      "key_benefits": [
+        "Energy efficient operation",
+        "Smooth and quiet ride",
+        "Advanced safety features",
+        "Low maintenance requirements",
+        "Space-saving design"
+      ],
+      "category_slug": "passenger-elevators",
+      "brand_slug": "otis",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "gen2-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [
+        "gallery-1.jpg",
+        "gallery-2.jpg",
+        "gallery-3.jpg"
+      ],
+      "images_360": [
+        "360-1.jpg",
+        "360-2.jpg"
+      ],
+      "specifications": {
+        "product_type": "Passenger",
+        "capacity_kg": 1000,
+        "num_people": 13,
+        "max_speed_mps": 1.75,
+        "max_travel_m": 50,
+        "motor_type": "Gearless",
+        "pit_depth_mm": 1500,
+        "headroom_mm": 4200,
+        "room_size": "2000x2000",
+        "notes": {
+          "capacity_kg": "Standard capacity, can be customized up to 2000kg",
+          "max_speed_mps": "Speed can be adjusted based on building requirements",
+          "motor_type": "Gearless design for smoother operation and energy efficiency"
+        }
+      },
+      "documents": [
+        {
+          "title": "Technical Brochure",
+          "file_path": "gen2-brochure.pdf",
+          "file_type": "pdf",
+          "file_size": 2048000
+        },
+        {
+          "title": "Installation Guide",
+          "file_path": "gen2-installation.pdf",
+          "file_type": "pdf",
+          "file_size": 1536000
+        }
+      ]
+    }
+  ]
+}
+

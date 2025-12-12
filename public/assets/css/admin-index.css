@@ -1,0 +1,312 @@
+     .dashboard-table tbody tr {
+         transition: background-color 0.2s ease-in-out;
+     }
+
+     .dashboard-table tbody tr:hover {
+         background-color: #f9fafb;
+         /* Adds a subtle hover effect */
+     }
+
+     .table-avatar {
+         width: 40px;
+         height: 40px;
+         border-radius: 50%;
+         background-color: var(--brand-red);
+         color: white;
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         font-weight: 600;
+         font-size: 1rem;
+     }
+
+     .table-action-btn {
+         background-color: #f3f4f6;
+         /* Lighter default grey */
+         color: #374151;
+         padding: 8px 16px;
+         /* INCREASED PADDING FOR LARGER SIZE */
+         font-size: 0.875rem;
+         /* SLIGHTLY LARGER FONT */
+         font-weight: 600;
+         border-radius: 8px;
+         /* Slightly more rounded */
+         text-decoration: none;
+         transition: all 0.2s ease-in-out;
+         line-height: 1;
+         border: 1px solid #e5e7eb;
+     }
+
+     .table-action-btn:hover {
+         background-color: var(--brand-red);
+         /* #A52A2A */
+         color: white;
+         border-color: var(--brand-red);
+         transform: translateY(-2px);
+         box-shadow: 0 4px 10px rgba(165, 42, 42, 0.2);
+     }
+
+
+     /* =================================================================
+       PROFESSIONAL LIGHT THEME DASHBOARD STYLES
+    ================================================================= */
+     :root {
+         --brand-red: #A52A2A;
+         --brand-red-light: #d85c5c;
+         --brand-body-bg: #f3f4f6;
+         /* Main background */
+         --brand-card-bg: #FFFFFF;
+         /* Card background */
+         --brand-border: #e5e7eb;
+         --brand-heading: #111827;
+         --brand-text: #6b7280;
+     }
+
+     .main-content {
+         background-color: var(--brand-body-bg) !important;
+     }
+
+     .dashboard-kpi-card,
+     .dashboard-chart-card {
+         background-color: var(--brand-card-bg);
+         border: 1px solid var(--brand-border);
+         border-radius: 0.75rem;
+         padding: 1.5rem;
+         transition: all 0.3s ease;
+         height: 100%;
+     }
+
+     .dashboard-kpi-card:hover,
+     .dashboard-chart-card:hover {
+         transform: translateY(-5px);
+         box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
+         border-color: var(--brand-red);
+     }
+
+     .kpi-icon {
+         background-color: #fce8e8;
+         color: var(--brand-red);
+         border-radius: 50%;
+         width: 50px;
+         height: 50px;
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         font-size: 1.5rem;
+     }
+
+     .kpi-title {
+         color: var(--brand-text);
+         font-size: 0.9rem;
+         font-weight: 500;
+     }
+
+     .kpi-value {
+         color: var(--brand-heading);
+         font-size: 2.25rem;
+         font-weight: 700;
+     }
+
+     .chart-title {
+         font-size: 1.25rem;
+         font-weight: 600;
+         color: var(--brand-heading);
+     }
+
+     .dashboard-table thead th {
+         color: var(--brand-text);
+         text-transform: uppercase;
+         font-size: 0.75rem;
+         letter-spacing: 0.05em;
+         background-color: #f9fafb;
+         border-bottom: 1px solid var(--brand-border);
+     }
+
+     .dashboard-table tbody td {
+         color: #374151;
+         border-color: var(--brand-border);
+     }
+
+     .dashboard-table .badge-status {
+         padding: 4px 10px;
+         border-radius: 12px;
+         font-weight: 500;
+         font-size: 0.8rem;
+     }
+
+     .badge-status.new {
+         background-color: #d1fae5;
+         color: #065f46;
+     }
+
+     .badge-status.pending {
+         background-color: #fef3c7;
+         color: #92400e;
+     }
+
+     .badge-status.high {
+         background-color: #fee2e2;
+         color: #991b1b;
+     }
+
+     .countdown-grid {
+         display: grid;
+         grid-template-columns: repeat(4, 1fr);
+         gap: 1rem;
+         text-align: center;
+     }
+
+     .countdown-value {
+         font-size: 2.5rem;
+         font-weight: 700;
+         color: var(--brand-red);
+         line-height: 1;
+     }
+
+     .countdown-label {
+         font-size: 0.8rem;
+         color: var(--brand-text);
+         text-transform: uppercase;
+     }
+
+     .task-list {
+         display: flex;
+         flex-direction: column;
+         gap: 0.5rem;
+     }
+
+     .task-item {
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         padding: 0.75rem 1rem;
+         border-radius: 0.5rem;
+         transition: background-color 0.2s;
+     }
+
+     .task-item:hover {
+         background-color: #f9fafb;
+     }
+
+
+
+     .table-header-modern th {
+         background-color: var(--wm-light-gray) !important;
+         /* خلفية ناعمة وموحدة */
+         border-bottom: 2px solid var(--wm-red) !important;
+         /* خط واضح بلون الهوية */
+         color: var(--wm-dark-gray) !important;
+         /* نص داكن لقراءة أفضل */
+         font-family: var(--wm-font);
+         text-transform: capitalize !important;
+         /* Title Case بشكل أنيق */
+         font-size: 0.875rem !important;
+         /* حجم واضح وأنيق */
+         font-weight: 600 !important;
+         padding: 0.75rem 1rem !important;
+         letter-spacing: 0.3px;
+     }
+
+     /* =================================================================
+   NEW: RESPONSIVE DESIGN ADJUSTMENTS
+================================================================= */
+     /* For screens smaller than 992px (tablets and below) */
+     @media (max-width: 991px) {
+
+         .dashboard-kpi-card,
+         .dashboard-chart-card {
+             margin-bottom: 1.5rem;
+             /* Add spacing below cards when they stack */
+         }
+     }
+
+     /* For screens smaller than 768px (mobile phones) */
+     @media (max-width: 767px) {
+
+         /* Adjust padding and font sizes for cards */
+         .dashboard-kpi-card,
+         .dashboard-chart-card {
+             padding: 1rem;
+         }
+
+         .kpi-value {
+             font-size: 1.8rem;
+         }
+
+         .chart-title {
+             font-size: 1.1rem;
+         }
+
+         /* Fix countdown grid to be 2x2 */
+         .countdown-grid {
+             grid-template-columns: repeat(2, 1fr);
+             gap: 1.5rem;
+         }
+
+         /* Fix task list items to be vertical */
+         .task-item {
+             flex-direction: column;
+             align-items: flex-start;
+             gap: 0.75rem;
+         }
+
+         .task-item .d-flex.align-items-center:last-child {
+             width: 100%;
+             justify-content: space-between;
+         }
+
+         /* Redesign the table for mobile */
+         .dashboard-table thead {
+             display: none;
+         }
+
+         .dashboard-table tr {
+             display: block;
+             margin-bottom: 1rem;
+             border: 1px solid var(--brand-border);
+             border-radius: 0.5rem;
+             box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+         }
+
+         .dashboard-table td {
+             display: block;
+             text-align: right;
+             padding-left: 50%;
+             position: relative;
+             border: none;
+             padding-top: 0.75rem;
+             padding-bottom: 0.75rem;
+         }
+
+         .dashboard-table td:before {
+             content: attr(data-label);
+             position: absolute;
+             left: 1rem;
+             width: 45%;
+             padding-right: 10px;
+             white-space: nowrap;
+             text-align: left;
+             font-weight: 600;
+             color: var(--brand-heading);
+         }
+
+         .dashboard-table tbody td:nth-of-type(1):before {
+             content: "Name";
+         }
+
+         .dashboard-table tbody td:nth-of-type(2):before {
+             content: "Email";
+         }
+
+         .dashboard-table tbody td:nth-of-type(3):before {
+             content: "Phone";
+         }
+
+         .dashboard-table tbody td:nth-of-type(4):before {
+             content: "Message";
+         }
+
+         .dashboard-table tbody td:nth-of-type(5):before {
+             content: "Date";
+         }
+     }

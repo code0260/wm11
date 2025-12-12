@@ -1,0 +1,146 @@
+/* Main direction and alignment */
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Reverse margins and paddings */
+.me-2 {
+    margin-right: 0 !important;
+    margin-left: 0.5rem !important;
+}
+
+.ms-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+
+.ps-3 {
+    padding-right: 0 !important;
+    padding-left: 1rem !important;
+}
+
+.text-md-end {
+    text-align: left !important;
+}
+
+/* Reverse floats and positioning */
+.float-end {
+    float: left !important;
+}
+
+/* Adjust navigation and other components */
+.header .navigation__list {
+    margin-right: 4.375rem;
+    margin-left: 0;
+}
+
+.header-tools {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.footer .social-links li:not(:last-child) {
+    margin-left: 22px;
+    margin-right: 0;
+}
+
+
+
+.header-desk .header-tools__item {
+    margin-left: 0;
+    margin-right: 15px;
+}
+
+.header-desk .user-menu-container a.header-tools__item {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.header-desk .user-menu-container span {
+    margin-right: 0;
+    margin-left: 6px;
+}
+
+.services-submenu,
+.user-dropdown {
+    left: auto !important;
+    right: 0 !important;
+    text-align: right;
+}
+
+.services-submenu .inner-submenu {
+    left: auto;
+    right: 100%;
+}
+
+.services-submenu .has-inner-submenu>a .fa-chevron-right {
+    transform: rotate(180deg);
+}
+
+.service-details .services-list a i.bi {
+    margin-left: 10px;
+    margin-right: 0;
+}
+
+
+
+
+
+
+
+.header-desk .navigation {
+    flex-grow: 1;
+}
+
+.header-desk .header-tools {
+    margin-left: 0;
+}
+
+.header-desk_type_1 .logo {
+    margin-right: 0;
+    margin-left: 2.1875rem;
+}
+
+
+.hero-company-name {
+    direction: ltr;
+}
+
+.header-tools-mobile {
+    flex-direction: row-reverse;
+}
+
+
+/* Fix for 360 Icon Position in RTL */
+.view-360-btn-overlay {
+    right: auto;
+    left: 1rem;
+}
+
+/* Fix for Location Section Icons in RTL */
+.contact-info-list li i {
+    margin-right: 0 !important;
+    margin-left: 20px !important;
+}
+
+.contact-info-item .icon {
+    margin-right: 0 !important;
+    margin-left: 20px !important;
+}
+
+/* Fix for Location Section Text Alignment in RTL */
+.section-title-left,
+.section-subtitle-left {
+    text-align: right;
+}
+
+.contact-info-list li div {
+    text-align: right;
+}
+
+/* Fix for Location Map Wrapper in RTL */
+.location-map-wrapper-redesigned iframe {
+    left: auto;
+    right: 0;
+}

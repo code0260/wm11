@@ -1,0 +1,50 @@
+[1mdiff --git a/app/Models/Category.php b/app/Models/Category.php[m
+[1mindex 314a12c..6456bec 100644[m
+[1m--- a/app/Models/Category.php[m
+[1m+++ b/app/Models/Category.php[m
+[36m@@ -1,19 +1,21 @@[m
+ <?php[m
+ [m
+ namespace App\Models;[m
+[32m+[m
+ use Illuminate\Database\Eloquent\Factories\HasFactory;[m
+ use Illuminate\Database\Eloquent\Model;[m
+ [m
+ class Category extends Model[m
+ {[m
+     use HasFactory;[m
+[31m-    [m
+[32m+[m
+     protected $fillable = ['name', 'name_en', 'name_ar', 'slug', 'image', 'description_en', 'description_ar'];[m
+[31m-    [m
+[31m-    public function products(){[m
+[32m+[m
+[32m+[m[32m    public function products()[m
+[32m+[m[32m    {[m
+         return $this->hasMany(Product::class);[m
+     }[m
+[31m-    [m
+[32m+[m
+     // Accessor to get the name in the current locale[m
+     public function getNameAttribute()[m
+     {[m
+[36m@@ -21,9 +23,10 @@[m [mpublic function getNameAttribute()[m
+         if ($locale === 'ar') {[m
+             return $this->attributes['name_ar'] ?? $this->attributes['name_en'] ?? $this->attributes['name'] ?? '';[m
+         }[m
+[32m+[m
+         return $this->attributes['name_en'] ?? $this->attributes['name'] ?? '';[m
+     }[m
+[31m-    [m
+[32m+[m
+     // Accessor to get the description in the current locale[m
+     public function getDescriptionAttribute()[m
+     {[m
+[36m@@ -31,6 +34,7 @@[m [mpublic function getDescriptionAttribute()[m
+         if ($locale === 'ar') {[m
+             return $this->attributes['description_ar'] ?? $this->attributes['description_en'] ?? $this->attributes['description'] ?? '';[m
+         }[m
+[32m+[m
+         return $this->attributes['description_en'] ?? $this->attributes['description'] ?? '';[m
+     }[m
+ }[m

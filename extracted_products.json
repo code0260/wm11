@@ -1,0 +1,169 @@
+{
+  "categories": [],
+  "brands": [],
+  "products": [],
+  "pages_info": [
+    {
+      "page_num": 1,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_01.png"
+    },
+    {
+      "page_num": 2,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_02.png"
+    },
+    {
+      "page_num": 3,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_03.png"
+    },
+    {
+      "page_num": 4,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_04.png"
+    },
+    {
+      "page_num": 5,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_05.png"
+    },
+    {
+      "page_num": 6,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_06.png"
+    },
+    {
+      "page_num": 7,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_07.png"
+    },
+    {
+      "page_num": 8,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_08.png"
+    },
+    {
+      "page_num": 9,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_09.png"
+    },
+    {
+      "page_num": 10,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_10.png"
+    },
+    {
+      "page_num": 11,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_11.png"
+    },
+    {
+      "page_num": 12,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_12.png"
+    },
+    {
+      "page_num": 13,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_13.png"
+    },
+    {
+      "page_num": 14,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_14.png"
+    },
+    {
+      "page_num": 15,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_15.png"
+    },
+    {
+      "page_num": 16,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_16.png"
+    },
+    {
+      "page_num": 17,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_17.png"
+    },
+    {
+      "page_num": 18,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_18.png"
+    },
+    {
+      "page_num": 19,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_19.png"
+    },
+    {
+      "page_num": 20,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_20.png"
+    },
+    {
+      "page_num": 21,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_21.png"
+    },
+    {
+      "page_num": 22,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_22.png"
+    },
+    {
+      "page_num": 23,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_23.png"
+    },
+    {
+      "page_num": 24,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_24.png"
+    },
+    {
+      "page_num": 25,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_25.png"
+    },
+    {
+      "page_num": 26,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_26.png"
+    },
+    {
+      "page_num": 27,
+      "text": "",
+      "has_text": false,
+      "image_path": "page_27.png"
+    }
+  ]
+}

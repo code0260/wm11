@@ -1,0 +1,2234 @@
+{
+  "categories": [
+    {
+      "name_en": "Passenger Elevators",
+      "name_ar": "مصاعد الركاب",
+      "slug": "passenger-elevators",
+      "image": "passenger-elevators.jpg"
+    },
+    {
+      "name_en": "Indoor Elevators",
+      "name_ar": "المصاعد الداخلية",
+      "slug": "indoor-elevators",
+      "image": "indoor-elevators.jpg"
+    },
+    {
+      "name_en": "Outdoor Elevators",
+      "name_ar": "المصاعد الخارجية",
+      "slug": "outdoor-elevators",
+      "image": "outdoor-elevators.jpg"
+    },
+    {
+      "name_en": "Hospital Elevators",
+      "name_ar": "مصاعد المستشفيات",
+      "slug": "hospital-elevators",
+      "image": "hospital-elevators.jpg"
+    },
+    {
+      "name_en": "Hotel and Shopping Mall Elevators",
+      "name_ar": "مصاعد الفنادق والمراكز التجارية",
+      "slug": "hotel-shopping-mall-elevators",
+      "image": "hotel-shopping-mall-elevators.jpg"
+    },
+    {
+      "name_en": "Freight Elevators",
+      "name_ar": "مصاعد البضائع",
+      "slug": "freight-elevators",
+      "image": "freight-elevators.jpg"
+    },
+    {
+      "name_en": "Food Elevators",
+      "name_ar": "مصاعد الطعام",
+      "slug": "food-elevators",
+      "image": "food-elevators.jpg"
+    },
+    {
+      "name_en": "Elevator Motors",
+      "name_ar": "محركات المصاعد",
+      "slug": "elevator-motors",
+      "image": "elevator-motors.jpg"
+    },
+    {
+      "name_en": "Dumbwaiter Motors",
+      "name_ar": "محركات مصاعد الخدمة",
+      "slug": "dumbwaiter-motors",
+      "image": "dumbwaiter-motors.jpg"
+    },
+    {
+      "name_en": "Electric Winches",
+      "name_ar": "روافع كهربائية",
+      "slug": "electric-winches",
+      "image": "electric-winches.jpg"
+    },
+    {
+      "name_en": "Elevator Door Systems",
+      "name_ar": "أنظمة أبواب المصاعد",
+      "slug": "elevator-door-systems",
+      "image": "elevator-door-systems.jpg"
+    },
+    {
+      "name_en": "Hydraulic Elevators",
+      "name_ar": "المصاعد الهيدروليكية",
+      "slug": "hydraulic-elevators",
+      "image": "hydraulic-elevators.jpg"
+    },
+    {
+      "name_en": "Control Systems",
+      "name_ar": "أنظمة التحكم",
+      "slug": "control-systems",
+      "image": "control-systems.jpg"
+    },
+    {
+      "name_en": "Elevator Cabins",
+      "name_ar": "كبائن المصاعد",
+      "slug": "elevator-cabins",
+      "image": "elevator-cabins.jpg"
+    }
+  ],
+  "brands": [
+    {
+      "name_en": "White Meteors",
+      "name_ar": "الشهب البيضاء",
+      "slug": "white-meteors",
+      "image": "white-meteors-logo.png"
+    },
+    {
+      "name_en": "SICOR",
+      "name_ar": "سيكور",
+      "slug": "sicor",
+      "image": "sicor-logo.png"
+    },
+    {
+      "name_en": "MONTANARI",
+      "name_ar": "مونتاناري",
+      "slug": "montanari",
+      "image": "montanari-logo.png"
+    },
+    {
+      "name_en": "ALBERTO SASSI",
+      "name_ar": "ألبرتو ساسي",
+      "slug": "alberto-sassi",
+      "image": "alberto-sassi-logo.png"
+    },
+    {
+      "name_en": "MONA DRIVE",
+      "name_ar": "مونا درايف",
+      "slug": "mona-drive",
+      "image": "mona-drive-logo.png"
+    },
+    {
+      "name_en": "TNOFAB",
+      "name_ar": "تينوفاب",
+      "slug": "tnofab",
+      "image": "tnofab-logo.png"
+    },
+    {
+      "name_en": "APT HANDLING",
+      "name_ar": "ابت هاندلينج",
+      "slug": "apt-handling",
+      "image": "apt-handling-logo.png"
+    },
+    {
+      "name_en": "GEFRAN",
+      "name_ar": "جيفران",
+      "slug": "gefran",
+      "image": "gefran-logo.png"
+    },
+    {
+      "name_en": "MONARCH",
+      "name_ar": "مونارك",
+      "slug": "monarch",
+      "image": "monarch-logo.png"
+    },
+    {
+      "name_en": "MIKROLIFT",
+      "name_ar": "مايكروليفت",
+      "slug": "mikrolift",
+      "image": "mikrolift-logo.png"
+    },
+    {
+      "name_en": "VEGA",
+      "name_ar": "فيغا",
+      "slug": "vega",
+      "image": "vega-logo.png"
+    },
+    {
+      "name_en": "FUJI HITECH",
+      "name_ar": "فوجي هاي تك",
+      "slug": "fuji-hitech",
+      "image": "fuji-hitech-logo.png"
+    }
+  ],
+  "products": [
+    {
+      "name_en": "Indoor Passenger Elevator",
+      "name_ar": "مصعد ركاب داخلي",
+      "slug": "indoor-passenger-elevator",
+      "tagline_en": "Practical and elegant solution for moving between floors",
+      "tagline_ar": "حل عملي وأنيق للتنقل بين الطوابق",
+      "overview_en": "Indoor elevators are a practical and elegant solution for moving between floors in residential and commercial buildings. Thanks to their modern design and lack of need for a traditional shaft or pit, they are easy to install without requiring major structural changes. They feature a stylish design that combines functionality with aesthetics, often including transparent glass panels and interior mirrors for an elegant touch. These elevators are specifically designed for compact spaces, making them ideal for villas and smaller buildings, with additional safety features that ensure suitability for family use.",
+      "overview_ar": "تعتبر المصاعد الداخلية حلاً عمليا وأنيقا لتسهيل التنقل بين الطوابق داخل المباني السكنية والتجارية بفضل تصميمها العصري وقدرتها على التكيف مع مختلف المساحات أصبحت خيارًا مفضلا في المنازل الحديثة والمباني الصغيرة لا تحتاج هذه المصاعد إلى بئر تقليدي أو حفرة أرضية مما يجعل تركيبها أكثر سهولة ويقلل من الحاجة إلى تعديلات كبيرة في تصميم المبنى كما يمكن تزويدها بمزايا إضافية مثل مفاتيح الأمان لمنع الاستخدام غير المصرح به وهو ما يجعلها آمنة للاستخدام العائلي من أبرز مميزات المصاعد الداخلية تصميمها الجمالي الذي يجمع بين الوظيفة والفن غالبًا ما تحتوي على واجهات زجاجية شفافة ومرايا داخلية تضفي لمسة من الأناقة وتجعلها تحفة فنية تكمل ديكور المنزل أو المبنى إضافة إلى ذلك صممت هذه المصاعد لتناسب المساحات الضيقة مما يجعلها مثالية للفلل أو المباني الصغيرة",
+      "key_benefits": [
+        "Modern design without traditional shaft or pit",
+        "Easy installation without major structural changes",
+        "Stylish design combining functionality with aesthetics",
+        "Transparent glass panels and interior mirrors",
+        "Ideal for compact spaces and villas",
+        "Additional safety features for family use"
+      ],
+      "category_slug": "indoor-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "indoor-passenger-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Passenger",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "installation": "No traditional shaft or pit required",
+          "design": "Transparent glass panels and interior mirrors available"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Outdoor Elevator",
+      "name_ar": "مصعد خارجي",
+      "slug": "outdoor-elevator",
+      "tagline_en": "Practical and innovative solution for buildings",
+      "tagline_ar": "حل عملي ومبتكر للمباني",
+      "overview_en": "Outdoor elevators are a practical and innovative solution for buildings not originally designed for elevators. They can be installed on exterior walls, allowing flexible placement without extensive interior or structural modifications. They can be customized to align with building architecture, balancing functionality and aesthetics. They provide greater privacy by enabling access to upper floors without passing through the home's interior, making them suitable for villas and buildings requiring independent movement. They are constructed with robust materials to withstand weather conditions (wind and rain) while maintaining a modern design that enhances the building's façade. They are an ideal choice for both residential and commercial buildings due to ease of installation, enhanced privacy, and reliable performance.",
+      "overview_ar": "المصاعد الخارجية حلاً عمليا ومبتكرا للمباني التي لم يتم تجهيزها مسبقا لتركيب مصاعد يمكن تركيبها على الجدران الخارجية مما يتيح مرونة في التنسيب دون الحاجة إلى تعديلات داخلية أو هيكلية واسعة يمكن تخصيصها لتتناسب مع هندسة المبنى متوازنة بين الوظيفة والجمالية توفر خصوصية أكبر حيث تمكن من الوصول إلى الطوابق العلوية دون المرور عبر المساحات الداخلية للمنزل مما يجعلها مناسبة للفلل والمباني التي تتطلب حركة مستقلة هياكل متينة مصممة لتحمل العوامل الجوية المختلفة مثل الرياح والأمطار مع تصاميم عصرية تعزز واجهة المبنى الحل الأمثل للمباني السكنية والتجارية حيث تجمع بين سهولة التركيب الخصوصية والأداء الموثوق",
+      "key_benefits": [
+        "Installation on exterior walls without interior modifications",
+        "Customizable to align with building architecture",
+        "Greater privacy for independent movement",
+        "Robust materials to withstand weather conditions",
+        "Modern design enhancing building façade",
+        "Ideal for residential and commercial buildings"
+      ],
+      "category_slug": "outdoor-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "outdoor-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Passenger",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "installation": "Can be installed on exterior walls",
+          "weather_resistance": "Designed to withstand wind and rain"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Hospital Elevator",
+      "name_ar": "مصعد المستشفيات",
+      "slug": "hospital-elevator",
+      "tagline_en": "Safe and silent patient transport",
+      "tagline_ar": "نقل آمن وصامت للمرضى",
+      "overview_en": "Hospital elevators play a critical role in ensuring smooth movement of patients, visitors, and medical staff. They are designed to meet high standards of health, safety, and operational efficiency. They are constructed with antibacterial, easy-to-clean materials for a hygienic environment and strict cleanliness standards. They feature advanced ventilation systems for air quality, comfort, and health protection for patients and companions. They have spacious cabins designed to accommodate heavy loads, hospital beds, and emergency equipment. They are equipped with advanced emergency systems including audio communication and backup batteries for uninterrupted operation. They facilitate quiet and seamless movement of stretchers and medical equipment, minimizing disturbances. White Meteors is dedicated to providing comprehensive solutions for medical facilities.",
+      "overview_ar": "تلعب مصاعد المستشفيات دورًا حاسمًا في ضمان حركة سلسة للمرضى والزوار والطاقم الطبي مصممة لتلبية أعلى معايير الصحة والسلامة والكفاءة التشغيلية مصنوعة من مواد مضادة للبكتيريا وسهلة التنظيف لبيئة صحية ومعايير نظافة صارمة تتميز بأنظمة تهوية متقدمة لجودة الهواء والراحة وحماية الصحة للمرضى والمرافقين كبائن واسعة مصممة لاستيعاب الأحمال الثقيلة وأسرّة المستشفيات ومعدات الطوارئ مجهزة بأنظمة طوارئ متقدمة تشمل الاتصال الصوتي وبطاريات احتياطية للتشغيل دون انقطاع تسهل الحركة الهادئة والسلسة للأسرة والمعدات الطبية وتقليل الاضطرابات الشهب البيضاء ملتزمة بتقديم حلول شاملة للمرافق الطبية",
+      "key_benefits": [
+        "Smooth movement of patients, visitors, and medical staff",
+        "Highest standards of health, safety, and operational efficiency",
+        "Antibacterial, easy-to-clean materials",
+        "Hygienic environment with strict cleanliness standards",
+        "Advanced ventilation systems for air quality",
+        "Comfort and health protection for patients and companions",
+        "Spacious cabins for hospital beds and emergency equipment",
+        "Advanced emergency systems with audio communication and backup batteries",
+        "Quiet and seamless operation minimizing disturbances"
+      ],
+      "category_slug": "hospital-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "hospital-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Hospital",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "materials": "Antibacterial, easy-to-clean materials",
+          "ventilation": "Advanced ventilation systems",
+          "emergency": "Audio communication and backup batteries"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Hotel and Shopping Mall Elevator",
+      "name_ar": "مصعد الفنادق والمراكز التجارية",
+      "slug": "hotel-shopping-mall-elevator",
+      "tagline_en": "The first impression starts here",
+      "tagline_ar": "الانطباع الأول يبدأ من هنا",
+      "overview_en": "White Meteors Elevators offers innovative, tailored solutions for luxury, hospitality, and retail, emphasizing performance and elegance for a smooth, safe, and memorable experience. For hotels, we provide a refined experience with quiet operation, smooth travel, and luxurious interior finishes that reflect the identity of each establishment, from boutique hotels to five-star properties. For shopping malls, we handle high traffic efficiently, combining powerful performance with fast mobility, and are equipped with intelligent control systems and modern designs for functionality and aesthetic appeal. We are committed to the highest safety standards and offer flexible solutions tailored to each project, supported by field expertise and a team of specialized engineers.",
+      "overview_ar": "تقدم الشهب البيضاء حلولاً مبتكرة ومصممة خصيصًا للرفاهية والضيافة والتجارة مع التركيز على الأداء والأناقة لتجربة سلسة وآمنة ولا تُنسى للفنادق نقدم تجربة راقية مع تشغيل هادئ وسفر سلس وتشطيبات داخلية فاخرة تعكس هوية كل مؤسسة من الفنادق البوتيكية إلى الفنادق الخمس نجوم للمولات نتعامل مع حركة المرور العالية بكفاءة نجمع بين الأداء القوي والتنقل السريع ومجهزون بأنظمة تحكم ذكية وتصاميم عصرية للوظائف والجاذبية الجمالية ملتزمون بأعلى معايير السلامة ونقدم حلولاً مرنة مصممة خصيصًا لكل مشروع مدعومة بخبرة ميدانية وفريق من المهندسين المتخصصين",
+      "key_benefits": [
+        "Quiet operation and smooth travel",
+        "Luxurious interior finishes",
+        "Reflects the identity of each establishment",
+        "Handles high traffic efficiently",
+        "Powerful performance with fast mobility",
+        "Intelligent control systems",
+        "Modern designs for functionality and aesthetic appeal",
+        "Highest safety standards",
+        "Flexible solutions tailored to each project"
+      ],
+      "category_slug": "hotel-shopping-mall-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "hotel-shopping-mall-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Commercial",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "hotels": "Quiet operation and luxurious finishes",
+          "shopping_malls": "Intelligent control systems for high traffic"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Freight Elevator with Traction Machine (High Capacity)",
+      "name_ar": "مصعد بضائع مع ماكينة جر (سعة عالية)",
+      "slug": "freight-elevator-traction-high-capacity",
+      "tagline_en": "Professional solutions, high performance, and advanced technology for heavy-duty lifting tasks",
+      "tagline_ar": "حلول احترافية وأداء عالي وتكنولوجيا متقدمة لمهام الرفع الثقيلة",
+      "overview_en": "Freight elevators by White Meteors provide comprehensive solutions to meet client needs. We design solutions for diverse client requirements through in-depth project studies including load characteristics, spatial dimensions, and usage. We use durable, high-quality materials for cabins with options including fully enclosed steel and open metal mesh for loading and ventilation. We focus on high load capacity and operational efficiency. We are committed to the latest quality and safety standards, advanced safety systems, and innovative engineering. We provide routine maintenance services. Our freight elevators are a long-term investment combining durability, flexibility, and high performance.",
+      "overview_ar": "مصاعد البضائع من الشهب البيضاء توفر حلولاً متكاملة لتلبية احتياجات العملاء نصمم حلولاً لمتطلبات العملاء المتنوعة من خلال دراسات مشاريع متعمقة تشمل خصائص الأحمال والأبعاد المكانية والاستخدام نستخدم مواد متينة عالية الجودة للكابينات مع خيارات تشمل الفولاذ المغلق بالكامل والشبكة المعدنية المفتوحة للتحميل والتهوية نركز على قدرة تحميل عالية وكفاءة تشغيلية ملتزمون بأحدث معايير الجودة والسلامة وأنظمة السلامة المتقدمة والهندسة المبتكرة نقدم خدمات صيانة دورية مصاعد البضائع لدينا استثمار طويل الأمد يجمع بين المتانة والمرونة والأداء العالي",
+      "key_benefits": [
+        "Professional solutions for heavy-duty lifting",
+        "High performance and advanced technology",
+        "Durable, high-quality materials",
+        "High load capacity and operational efficiency",
+        "Latest quality and safety standards",
+        "Advanced safety systems and innovative engineering",
+        "Routine maintenance services",
+        "Long-term investment with durability and flexibility"
+      ],
+      "category_slug": "freight-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "freight-elevator-traction-high-capacity",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Freight",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Traction",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "capacity": "High capacity design",
+          "materials": "Fully enclosed steel or open metal mesh options"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Freight Elevator with Electric Winch",
+      "name_ar": "مصعد بضائع مع رافعة كهربائية",
+      "slug": "freight-elevator-electric-winch",
+      "tagline_en": "The smart solution for small warehouses - A practical and reliable elevator for daily use",
+      "tagline_ar": "الحل الذكي للمستودعات الصغيرة - مصعد عملي وموثوق للاستخدام اليومي",
+      "overview_en": "Freight elevators by White Meteors provide comprehensive solutions to meet client needs. We design solutions for diverse client requirements through in-depth project studies including load characteristics, spatial dimensions, and usage. We use durable, high-quality materials for cabins with options including fully enclosed steel and open metal mesh for loading and ventilation. We focus on high load capacity and operational efficiency. We are committed to the latest quality and safety standards, advanced safety systems, and innovative engineering. We provide routine maintenance services. Our freight elevators are a long-term investment combining durability, flexibility, and high performance.",
+      "overview_ar": "مصاعد البضائع من الشهب البيضاء توفر حلولاً متكاملة لتلبية احتياجات العملاء نصمم حلولاً لمتطلبات العملاء المتنوعة من خلال دراسات مشاريع متعمقة تشمل خصائص الأحمال والأبعاد المكانية والاستخدام نستخدم مواد متينة عالية الجودة للكابينات مع خيارات تشمل الفولاذ المغلق بالكامل والشبكة المعدنية المفتوحة للتحميل والتهوية نركز على قدرة تحميل عالية وكفاءة تشغيلية ملتزمون بأحدث معايير الجودة والسلامة وأنظمة السلامة المتقدمة والهندسة المبتكرة نقدم خدمات صيانة دورية مصاعد البضائع لدينا استثمار طويل الأمد يجمع بين المتانة والمرونة والأداء العالي",
+      "key_benefits": [
+        "Smart solution for small warehouses",
+        "Practical and reliable for daily use",
+        "Durable, high-quality materials",
+        "High load capacity and operational efficiency",
+        "Latest quality and safety standards",
+        "Advanced safety systems and innovative engineering",
+        "Routine maintenance services",
+        "Long-term investment with durability and flexibility"
+      ],
+      "category_slug": "freight-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "freight-elevator-electric-winch",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Freight",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Electric Winch",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "application": "Ideal for small warehouses",
+          "materials": "Fully enclosed steel or open metal mesh options"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Food Elevator",
+      "name_ar": "مصعد الطعام",
+      "slug": "food-elevator",
+      "tagline_en": "Fast and safe transport with high quality standards",
+      "tagline_ar": "نقل سريع وآمن بأعلى معايير الجودة",
+      "overview_en": "White Meteors food elevators are designed for transporting food and beverages in commercial buildings, restaurants, and hotels. They are highly efficient, safe, and provide a hygienic environment due to moisture-resistant, easy-to-clean materials like stainless steel. They offer customization options for speed, capacity, and advanced safety systems. We provide regular maintenance services. Our food elevators are an effective solution for improving efficiency and ensuring food safety.",
+      "overview_ar": "مصاعد الطعام من الشهب البيضاء مصممة لنقل الطعام والمشروبات في المباني التجارية والمطاعم والفنادق عالية الكفاءة وآمنة وتوفر بيئة صحية بفضل المواد المقاومة للرطوبة وسهلة التنظيف مثل الفولاذ المقاوم للصدأ تقدم خيارات تخصيص للسرعة والقدرة وأنظمة السلامة المتقدمة نقدم خدمات صيانة دورية مصاعد الطعام لدينا حل فعال لتحسين الكفاءة وضمان سلامة الطعام",
+      "key_benefits": [
+        "Fast and safe transport",
+        "High quality standards",
+        "Highly efficient operation",
+        "Hygienic environment",
+        "Moisture-resistant and easy-to-clean materials",
+        "Stainless steel construction",
+        "Customizable speed, capacity, and safety systems",
+        "Regular maintenance services",
+        "Effective solution for food safety"
+      ],
+      "category_slug": "food-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "food-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Food Service",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "materials": "Stainless steel, moisture-resistant, easy-to-clean",
+          "customization": "Speed, capacity, and safety systems can be customized"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Small Machine Room Passenger Elevator",
+      "name_ar": "مصعد ركاب بغرفة ماكينة صغيرة",
+      "slug": "small-machine-room-passenger-elevator",
+      "tagline_en": "Compact design with efficient performance",
+      "tagline_ar": "تصميم مضغوط مع أداء فعال",
+      "overview_en": "Small Machine Room (SMR) passenger elevators are designed for buildings where space is limited. They feature a compact machine room design while maintaining high performance and reliability. These elevators are ideal for residential buildings, small commercial spaces, and retrofitting projects where traditional machine room elevators cannot be accommodated.",
+      "overview_ar": "مصاعد الركاب بغرفة ماكينة صغيرة مصممة للمباني التي تكون فيها المساحة محدودة. تتميز بتصميم غرفة ماكينة مضغوط مع الحفاظ على الأداء العالي والموثوقية. هذه المصاعد مثالية للمباني السكنية والمساحات التجارية الصغيرة ومشاريع التحديث حيث لا يمكن استيعاب مصاعد غرفة الماكينة التقليدية.",
+      "key_benefits": [
+        "Compact machine room design",
+        "High performance and reliability",
+        "Ideal for space-limited buildings",
+        "Suitable for residential and small commercial spaces",
+        "Perfect for retrofitting projects",
+        "Energy efficient operation"
+      ],
+      "category_slug": "passenger-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "small-machine-room-passenger-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Passenger",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Traction",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": "Small Machine Room",
+        "notes": {
+          "design": "Compact machine room design",
+          "application": "Ideal for space-limited buildings"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Machine Room-Less Passenger Elevator",
+      "name_ar": "مصعد ركاب بدون غرفة ماكينة",
+      "slug": "machine-room-less-passenger-elevator",
+      "tagline_en": "Maximum space efficiency without compromising performance",
+      "tagline_ar": "أقصى كفاءة للمساحة دون المساس بالأداء",
+      "overview_en": "Machine Room-Less (MRL) passenger elevators eliminate the need for a separate machine room, making them perfect for buildings with strict space constraints. The motor and control system are integrated into the elevator shaft, saving valuable building space while maintaining excellent performance, smooth operation, and energy efficiency.",
+      "overview_ar": "مصاعد الركاب بدون غرفة ماكينة تلغي الحاجة إلى غرفة ماكينة منفصلة، مما يجعلها مثالية للمباني ذات القيود الصارمة على المساحة. يتم دمج المحرك ونظام التحكم في عمود المصعد، مما يوفر مساحة قيمة في المبنى مع الحفاظ على الأداء الممتاز والتشغيل السلس وكفاءة الطاقة.",
+      "key_benefits": [
+        "No separate machine room required",
+        "Maximum space efficiency",
+        "Excellent performance and smooth operation",
+        "Energy efficient design",
+        "Ideal for buildings with space constraints",
+        "Integrated motor and control system"
+      ],
+      "category_slug": "passenger-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "machine-room-less-passenger-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Passenger",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": "Machine Room-Less",
+        "notes": {
+          "design": "No separate machine room required",
+          "application": "Ideal for buildings with space constraints"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Hydraulic Elevator",
+      "name_ar": "مصعد هيدروليكي",
+      "slug": "hydraulic-elevator",
+      "tagline_en": "Reliable and cost-effective vertical transportation",
+      "tagline_ar": "نقل عمودي موثوق وفعال من حيث التكلفة",
+      "overview_en": "Hydraulic elevators use fluid power to move the elevator car, making them ideal for low to mid-rise buildings. They are known for their reliability, smooth operation, and cost-effectiveness. Hydraulic elevators require a machine room typically located at the lowest landing level, making them suitable for buildings where overhead space is limited.",
+      "overview_ar": "المصاعد الهيدروليكية تستخدم الطاقة الهيدروليكية لتحريك كابينة المصعد، مما يجعلها مثالية للمباني منخفضة ومتوسطة الارتفاع. تشتهر بموثوقيتها وتشغيلها السلس وفعاليتها من حيث التكلفة. تتطلب المصاعد الهيدروليكية غرفة ماكينة تقع عادة في أدنى مستوى هبوط، مما يجعلها مناسبة للمباني التي تكون فيها المساحة العلوية محدودة.",
+      "key_benefits": [
+        "Reliable and cost-effective",
+        "Smooth operation",
+        "Ideal for low to mid-rise buildings",
+        "Suitable for buildings with limited overhead space",
+        "Easy maintenance",
+        "Proven technology"
+      ],
+      "category_slug": "hydraulic-elevators",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "hydraulic-elevator",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Passenger",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Hydraulic",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "application": "Ideal for low to mid-rise buildings",
+          "maintenance": "Easy maintenance and proven technology"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Center Opening Door System",
+      "name_ar": "نظام باب فتح مركزي",
+      "slug": "center-opening-door-system",
+      "tagline_en": "Elegant and space-efficient door solution",
+      "tagline_ar": "حل باب أنيق وفعال للمساحة",
+      "overview_en": "Center opening door systems feature doors that open from the center, meeting in the middle. This design maximizes the opening width while minimizing the space required for door operation. Ideal for elevators where maximum opening width is needed, providing easy access for passengers and accommodating larger items.",
+      "overview_ar": "أنظمة الأبواب ذات الفتح المركزي تتميز بأبواب تفتح من الوسط وتلتقي في المنتصف. هذا التصميم يزيد من عرض الفتحة مع تقليل المساحة المطلوبة لتشغيل الباب. مثالية للمصاعد التي تحتاج إلى أقصى عرض فتحة، مما يوفر سهولة الوصول للركاب واستيعاب العناصر الكبيرة.",
+      "key_benefits": [
+        "Maximum opening width",
+        "Space-efficient design",
+        "Easy access for passengers",
+        "Accommodates larger items",
+        "Elegant and modern appearance",
+        "Smooth and quiet operation"
+      ],
+      "category_slug": "elevator-door-systems",
+      "brand_slug": "white-meteors",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "center-opening-door-system",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Door System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "door_type": "Center Opening",
+          "application": "Ideal for maximum opening width requirements"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Side Opening Door System",
+      "name_ar": "نظام باب فتح جانبي",
+      "slug": "side-opening-door-system",
+      "tagline_en": "Traditional and reliable door solution",
+      "tagline_ar": "حل باب تقليدي وموثوق",
+      "overview_en": "Side opening door systems feature doors that slide to one side, providing a reliable and traditional door solution. This design is suitable for various elevator applications and offers smooth, quiet operation. Ideal for elevators where side opening is preferred or required by space constraints.",
+      "overview_ar": "أنظمة الأبواب ذات الفتح الجانبي تتميز بأبواب تنزلق إلى جانب واحد، مما يوفر حلاً بابياً موثوقاً وتقليدياً. هذا التصميم مناسب لتطبيقات المصاعد المختلفة ويوفر تشغيلاً سلساً وهادئاً. مثالية للمصاعد حيث يكون الفتح الجانبي مفضلاً أو مطلوباً بسبب قيود المساحة.",
+      "key_benefits": [
+        "Reliable and traditional design",
+        "Smooth and quiet operation",
+        "Suitable for various applications",
+        "Space-efficient for side opening requirements",
+        "Proven technology",
+        "Easy maintenance"
+      ],
+      "category_slug": "elevator-door-systems",
+      "brand_slug": "white-meteors",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "side-opening-door-system",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Door System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "door_type": "Side Opening",
+          "application": "Suitable for various elevator applications"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Semi-Automatic Door System",
+      "name_ar": "نظام باب شبه آلي",
+      "slug": "semi-automatic-door-system",
+      "tagline_en": "Manual control with automatic assistance",
+      "tagline_ar": "تحكم يدوي مع مساعدة تلقائية",
+      "overview_en": "Semi-automatic door systems combine manual operation with automatic assistance, providing a cost-effective solution for elevators where full automation is not required. These systems offer smooth door operation with reduced power consumption, making them ideal for low-traffic applications.",
+      "overview_ar": "أنظمة الأبواب شبه الآلية تجمع بين التشغيل اليدوي والمساعدة التلقائية، مما يوفر حلاً فعالاً من حيث التكلفة للمصاعد حيث لا يكون الأتمتة الكاملة مطلوبة. هذه الأنظمة توفر تشغيلاً سلساً للأبواب مع تقليل استهلاك الطاقة، مما يجعلها مثالية للتطبيقات منخفضة الحركة.",
+      "key_benefits": [
+        "Cost-effective solution",
+        "Manual control with automatic assistance",
+        "Reduced power consumption",
+        "Smooth door operation",
+        "Ideal for low-traffic applications",
+        "Easy to operate"
+      ],
+      "category_slug": "elevator-door-systems",
+      "brand_slug": "white-meteors",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "semi-automatic-door-system",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Door System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "door_type": "Semi-Automatic",
+          "application": "Ideal for low-traffic applications"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "SICOR Gearless Motor",
+      "name_ar": "محرك سيكور بدون تروس",
+      "slug": "sicor-gearless-motor",
+      "tagline_en": "High-performance gearless traction motor",
+      "tagline_ar": "محرك جر عالي الأداء بدون تروس",
+      "overview_en": "SICOR gearless motors are designed for high-performance elevator applications. These motors offer smooth operation, energy efficiency, and reliability. Ideal for modern elevator systems requiring superior performance and minimal maintenance.",
+      "overview_ar": "محركات سيكور بدون تروس مصممة لتطبيقات المصاعد عالية الأداء. هذه المحركات توفر تشغيلاً سلساً وكفاءة في الطاقة والموثوقية. مثالية لأنظمة المصاعد الحديثة التي تتطلب أداءً فائقاً وصيانةً قليلة.",
+      "key_benefits": [
+        "High-performance design",
+        "Smooth and quiet operation",
+        "Energy efficient",
+        "Minimal maintenance required",
+        "Reliable and durable",
+        "Ideal for modern elevator systems"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "sicor",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "sicor-gearless-motor",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "SICOR",
+          "motor_type": "Gearless Traction"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "MONTANARI Geared Motor",
+      "name_ar": "محرك مونتاناري بتروس",
+      "slug": "montanari-geared-motor",
+      "tagline_en": "Reliable geared traction motor",
+      "tagline_ar": "محرك جر موثوق بتروس",
+      "overview_en": "MONTANARI geared motors provide reliable performance for various elevator applications. These motors are designed for durability and efficiency, making them suitable for both residential and commercial elevator systems.",
+      "overview_ar": "محركات مونتاناري بتروس توفر أداءً موثوقاً لتطبيقات المصاعد المختلفة. هذه المحركات مصممة للمتانة والكفاءة، مما يجعلها مناسبة لأنظمة المصاعد السكنية والتجارية.",
+      "key_benefits": [
+        "Reliable performance",
+        "Durable design",
+        "Energy efficient",
+        "Suitable for residential and commercial applications",
+        "Proven technology",
+        "Easy maintenance"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "montanari",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "montanari-geared-motor",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Geared",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "MONTANARI",
+          "motor_type": "Geared Traction"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "ALBERTO SASSI Gearless Motor",
+      "name_ar": "محرك ألبرتو ساسي بدون تروس",
+      "slug": "alberto-sassi-gearless-motor",
+      "tagline_en": "Premium gearless motor technology",
+      "tagline_ar": "تقنية محرك بدون تروس متميزة",
+      "overview_en": "ALBERTO SASSI gearless motors represent premium motor technology for high-end elevator applications. These motors deliver exceptional performance, smooth operation, and energy efficiency, making them ideal for luxury buildings and high-traffic installations.",
+      "overview_ar": "محركات ألبرتو ساسي بدون تروس تمثل تقنية محرك متميزة لتطبيقات المصاعد الراقية. هذه المحركات توفر أداءً استثنائياً وتشغيلاً سلساً وكفاءة في الطاقة، مما يجعلها مثالية للمباني الفاخرة والتركيبات عالية الحركة.",
+      "key_benefits": [
+        "Premium motor technology",
+        "Exceptional performance",
+        "Smooth and quiet operation",
+        "Energy efficient",
+        "Ideal for luxury buildings",
+        "Suitable for high-traffic installations"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "alberto-sassi",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "alberto-sassi-gearless-motor",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "ALBERTO SASSI",
+          "motor_type": "Gearless Traction"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "MONA DRIVE Geared Motor",
+      "name_ar": "محرك مونا درايف بتروس",
+      "slug": "mona-drive-geared-motor",
+      "tagline_en": "Efficient and cost-effective geared motor",
+      "tagline_ar": "محرك بتروس فعال ومناسب التكلفة",
+      "overview_en": "MONA DRIVE geared motors offer an efficient and cost-effective solution for elevator applications. These motors provide reliable performance with excellent value, making them suitable for a wide range of elevator installations.",
+      "overview_ar": "محركات مونا درايف بتروس توفر حلاً فعالاً ومناسب التكلفة لتطبيقات المصاعد. هذه المحركات توفر أداءً موثوقاً مع قيمة ممتازة، مما يجعلها مناسبة لمجموعة واسعة من تركيبات المصاعد.",
+      "key_benefits": [
+        "Efficient and cost-effective",
+        "Reliable performance",
+        "Excellent value",
+        "Suitable for wide range of applications",
+        "Proven technology",
+        "Easy to install and maintain"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "mona-drive",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "mona-drive-geared-motor",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Geared",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "MONA DRIVE",
+          "motor_type": "Geared Traction"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "SICOR SG38 Gearless Motor",
+      "name_ar": "محرك سيكور SG38 بدون تروس",
+      "slug": "sicor-sg38",
+      "tagline_en": "High performance gearless motor from Sicor Italy",
+      "tagline_ar": "محرك بدون تروس عالي الأداء من سيكور الإيطالية",
+      "overview_en": "High performance gearless motor from Sicor Italy. Designed for demanding elevator applications requiring superior torque and reliability.",
+      "overview_ar": "محرك بدون تروس عالي الأداء من سيكور الإيطالية. مصمم لتطبيقات المصاعد المتطلبة التي تحتاج إلى عزم فائق وموثوقية.",
+      "key_benefits": [
+        "High performance design",
+        "Superior torque (490 NM)",
+        "Wide power range (5.2 - 19.5 KW)",
+        "Flexible sheave diameter (120 - 240 MM)",
+        "Italian quality and reliability"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "sicor",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "sicor-sg38",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "SICOR",
+          "motor_model": "SG38",
+          "torque": "490 NM",
+          "power_range": "5.2 - 19.5 KW",
+          "sheave_diameter": "120 - 240 MM",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "SICOR SGS8 Gearless Motor",
+      "name_ar": "محرك سيكور SGS8 بدون تروس",
+      "slug": "sicor-sgs8",
+      "tagline_en": "Compact gearless motor for smaller applications",
+      "tagline_ar": "محرك بدون تروس مدمج للتطبيقات الأصغر",
+      "overview_en": "Compact gearless motor for smaller applications. Ideal for residential and low-rise commercial buildings where space is limited.",
+      "overview_ar": "محرك بدون تروس مدمج للتطبيقات الأصغر. مثالي للمباني السكنية والتجارية منخفضة الارتفاع حيث تكون المساحة محدودة.",
+      "key_benefits": [
+        "Compact design",
+        "Lower torque (245 NM)",
+        "Power range (2.5 - 7.4 KW)",
+        "Flexible sheave diameter (120 - 240 MM)",
+        "Ideal for smaller applications"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "sicor",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "sicor-sgs8",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "SICOR",
+          "motor_model": "SGS8",
+          "torque": "245 NM",
+          "power_range": "2.5 - 7.4 KW",
+          "sheave_diameter": "120 - 240 MM",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "MONTANARI MGX19 Gearless Motor",
+      "name_ar": "محرك مونتاناري MGX19 بدون تروس",
+      "slug": "montanari-mgx19",
+      "tagline_en": "Reliable gearless motor with high duty cycle",
+      "tagline_ar": "محرك بدون تروس موثوق مع دورة عمل عالية",
+      "overview_en": "Reliable gearless motor with high duty cycle. Designed for applications requiring frequent starts and continuous operation.",
+      "overview_ar": "محرك بدون تروس موثوق مع دورة عمل عالية. مصمم للتطبيقات التي تتطلب بدءاً متكرراً وتشغيلاً مستمراً.",
+      "key_benefits": [
+        "High duty cycle (S5 - 25% ED)",
+        "180 starts per hour",
+        "Torque: 140 NM",
+        "Sheave diameter: 120 - 160 MM",
+        "Reliable and durable"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "montanari",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "montanari-mgx19",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "MONTANARI",
+          "motor_model": "MGX19",
+          "torque": "140 NM",
+          "sheave_diameter": "120 - 160 MM",
+          "duty_class": "S5 - 25% ED",
+          "starts_per_hour": "180",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "ALBERTO SASSI G-400 T1 Gearless Motor",
+      "name_ar": "محرك ألبرتو ساسي G-400 T1 بدون تروس",
+      "slug": "sassi-g400-t1",
+      "tagline_en": "Powerful motor with flexible suspension options",
+      "tagline_ar": "محرك قوي مع خيارات تعليق مرنة",
+      "overview_en": "Powerful motor with flexible suspension options (1:1 or 2:1). Ideal for high-capacity elevators requiring superior performance.",
+      "overview_ar": "محرك قوي مع خيارات تعليق مرنة (1:1 أو 2:1). مثالي للمصاعد عالية السعة التي تتطلب أداءً فائقاً.",
+      "key_benefits": [
+        "High torque (640 NM)",
+        "Flexible suspension (1:1 or 2:1)",
+        "Wide sheave diameter range (210 - 600 MM)",
+        "Optional IP66 protection",
+        "Premium Italian quality"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "alberto-sassi",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "sassi-g400-t1",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "ALBERTO SASSI",
+          "motor_model": "G-400 T1",
+          "torque": "640 NM",
+          "suspension": "1:1 OR 2:1",
+          "sheave_diameter": "210 - 600 MM",
+          "protection": "Optional IP66",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "MONA DRIVE 320B Gearless Motor",
+      "name_ar": "محرك مونا درايف 320B",
+      "slug": "mona-320b",
+      "tagline_en": "Cost-effective Chinese gearless motor",
+      "tagline_ar": "محرك صيني بدون تروس اقتصادي وفعال",
+      "overview_en": "Cost-effective Chinese gearless motor. Provides reliable performance at an affordable price, making it ideal for budget-conscious projects.",
+      "overview_ar": "محرك صيني بدون تروس اقتصادي وفعال. يوفر أداءً موثوقاً بسعر مناسب، مما يجعله مثالي للمشاريع التي تركز على الميزانية.",
+      "key_benefits": [
+        "Cost-effective solution",
+        "Operating voltage: 380V",
+        "Sheave diameter: 320 MM",
+        "Suspension ratio: 2:1",
+        "Duty class: S5 - 40% ED",
+        "Reliable performance"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "mona-drive",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "mona-320b",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "MONA DRIVE",
+          "motor_model": "320B",
+          "operating_voltage": "380V",
+          "sheave_diameter": "320 MM",
+          "suspension_ratio": "2:1",
+          "duty_class": "S5 - 40% ED",
+          "origin": "China"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "SICOR MR12 Geared Motor",
+      "name_ar": "محرك سيكور MR12 بتروس",
+      "slug": "sicor-mr12",
+      "tagline_en": "Classic geared motor for standard applications",
+      "tagline_ar": "محرك بتروس كلاسيكي للتطبيقات القياسية",
+      "overview_en": "Classic geared motor for standard applications. Proven technology with multiple gear ratio options for various elevator configurations.",
+      "overview_ar": "محرك بتروس كلاسيكي للتطبيقات القياسية. تقنية مثبتة مع خيارات متعددة لنسب التروس لتكوينات المصاعد المختلفة.",
+      "key_benefits": [
+        "Proven technology",
+        "Multiple gear ratios (1/52, 1/45, 1/43, 2/53, 2/43)",
+        "Oil capacity: 3.8 Liters",
+        "Reliable and durable",
+        "Italian quality"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "sicor",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "sicor-mr12",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Geared",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "SICOR",
+          "motor_model": "MR12",
+          "gear_ratios": "1/52, 1/45, 1/43, 2/53, 2/43",
+          "oil_capacity": "3.8 Liters",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "ALBERTO SASSI LEO Geared Motor",
+      "name_ar": "محرك ألبرتو ساسي LEO بتروس",
+      "slug": "sassi-leo",
+      "tagline_en": "Versatile geared motor with wide pulley speed range",
+      "tagline_ar": "محرك بتروس متعدد الاستخدامات مع نطاق واسع لسرعة البكرة",
+      "overview_en": "Versatile geared motor with wide pulley speed range. Suitable for various elevator applications requiring different speed configurations.",
+      "overview_ar": "محرك بتروس متعدد الاستخدامات مع نطاق واسع لسرعة البكرة. مناسب لتطبيقات المصاعد المختلفة التي تتطلب تكوينات سرعة مختلفة.",
+      "key_benefits": [
+        "Wide pulley speed range (0.18 - 4.21 M/S)",
+        "Flexible sheave diameter (210 - 600 MM)",
+        "Multiple gear ratios (1/71, 1/55, 1/45, 2/71, 2/57, 3/47)",
+        "Versatile applications",
+        "Italian quality"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "alberto-sassi",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "sassi-leo",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Geared",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "motor_brand": "ALBERTO SASSI",
+          "motor_model": "LEO",
+          "pulley_speed": "0.18 - 4.21 M/S",
+          "sheave_diameter": "210 - 600 MM",
+          "gear_ratios": "1/71, 1/55, 1/45, 2/71, 2/57, 3/47",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "APT PA300A-20 Electric Winch Motor",
+      "name_ar": "محرك ونش كهربائي APT PA300A-20",
+      "slug": "apt-winch-pa300a",
+      "tagline_en": "Electric winch for smaller freight applications",
+      "tagline_ar": "ونش كهربائي لتطبيقات الشحن الأصغر",
+      "overview_en": "Electric winch for smaller freight applications with remote control. Ideal for small warehouses and light-duty lifting tasks.",
+      "overview_ar": "ونش كهربائي لتطبيقات الشحن الأصغر مع جهاز تحكم عن بعد. مثالي للمستودعات الصغيرة ومهام الرفع الخفيفة.",
+      "key_benefits": [
+        "Remote control operation",
+        "Automatic brake system",
+        "Power: 510W",
+        "Voltage: 220V",
+        "Lifting speed: 6-12 M/MIN",
+        "Ideal for small warehouses"
+      ],
+      "category_slug": "electric-winches",
+      "brand_slug": "apt-handling",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "apt-winch-pa300a",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Winch",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Electric Winch",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "power": "510W",
+          "voltage": "220V",
+          "lifting_speed": "6-12 M/MIN",
+          "features": "Remote Control, Automatic Brake"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "TNOFAB Dumbwaiter Motor",
+      "name_ar": "محرك مصعد طعام تنوفاب",
+      "slug": "tnofab-dumbwaiter",
+      "tagline_en": "Rope traction motor specifically for food elevators",
+      "tagline_ar": "محرك جر بالحبال مخصص لمصاعد الطعام",
+      "overview_en": "Rope traction motor specifically designed for food elevators. Features VVVF control for smooth operation and energy efficiency.",
+      "overview_ar": "محرك جر بالحبال مصمم خصيصاً لمصاعد الطعام. يتميز بتحكم VVVF للتشغيل السلس وكفاءة الطاقة.",
+      "key_benefits": [
+        "VVVF control system",
+        "Speed: 0.25 - 0.4 M/S",
+        "Voltage: 220V",
+        "Rope traction design",
+        "Ideal for food elevators",
+        "Turkish quality"
+      ],
+      "category_slug": "dumbwaiter-motors",
+      "brand_slug": "tnofab",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "tnofab-dumbwaiter",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Rope Traction",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "type": "Rope Traction",
+          "speed": "0.25 - 0.4 M/S",
+          "control": "VVVF",
+          "voltage": "220V",
+          "origin": "Turkey"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "GEFRAN Inverter (Vol. 200)",
+      "name_ar": "إنفرتر جيفران",
+      "slug": "gefran-inverter",
+      "tagline_en": "Italian inverter ensuring smooth operation and high energy efficiency",
+      "tagline_ar": "إنفرتر إيطالي يضمن تشغيلاً سلساً وكفاءة عالية في استهلاك الطاقة",
+      "overview_en": "Italian inverter ensuring smooth operation and high energy efficiency. Designed for precise motor speed control in elevator applications.",
+      "overview_ar": "إنفرتر إيطالي يضمن تشغيلاً سلساً وكفاءة عالية في استهلاك الطاقة. مصمم للتحكم الدقيق في سرعة المحرك في تطبيقات المصاعد.",
+      "key_benefits": [
+        "Smooth operation",
+        "High energy efficiency",
+        "Precise motor speed control",
+        "Italian quality and reliability",
+        "Voltage: 200V",
+        "Ideal for elevator applications"
+      ],
+      "category_slug": "control-systems",
+      "brand_slug": "gefran",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "gefran-inverter",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Control System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "origin": "Italy",
+          "function": "Motor Speed Control",
+          "voltage": "200V"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Monarch NICE 1000 Inverter",
+      "name_ar": "إنفرتر مونارك NICE 1000",
+      "slug": "monarch-nice-1000",
+      "tagline_en": "Advanced integrated elevator control system",
+      "tagline_ar": "نظام تحكم متكامل متطور للمصاعد",
+      "overview_en": "Advanced integrated elevator control system supporting vector control. Features CANBUS and MODBUS protocols for seamless integration.",
+      "overview_ar": "نظام تحكم متكامل متطور للمصاعد يدعم التحكم الموجه (Vector Control). يتميز ببروتوكولات CANBUS و MODBUS للتكامل السلس.",
+      "key_benefits": [
+        "Vector control support",
+        "Wide voltage range (380V - 480V)",
+        "Power range: 4KW - 45KW",
+        "CANBUS and MODBUS protocols",
+        "Integrated control system",
+        "Chinese quality and reliability"
+      ],
+      "category_slug": "control-systems",
+      "brand_slug": "monarch",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "monarch-nice-1000",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Control System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "voltage": "380V - 480V",
+          "power_range": "4KW - 45KW",
+          "protocols": "CANBUS, MODBUS",
+          "origin": "China"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Steel Cabin Series",
+      "name_ar": "مجموعة كبائن الستيل",
+      "slug": "steel-cabin-series",
+      "tagline_en": "Modern and refined appearance, resistant to rust",
+      "tagline_ar": "مظهر عصري وراقي، مقاوم للصدأ",
+      "overview_en": "Modern and refined appearance, resistant to rust. Includes models: WM-00212, WM-00211, WM-00210. Easy maintenance and durable construction.",
+      "overview_ar": "مظهر عصري وراقي، مقاوم للصدأ. يشمل الموديلات: WM-00212, WM-00211, WM-00210. صيانة سهلة وبناء متين.",
+      "key_benefits": [
+        "Rust resistant",
+        "Easy maintenance",
+        "Modern designs",
+        "Durable construction",
+        "Multiple model options",
+        "Refined appearance"
+      ],
+      "category_slug": "elevator-cabins",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "steel-cabin-series",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Cabin",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "models": "WM-00212, WM-00211, WM-00210",
+          "material": "Steel",
+          "features": "Rust resistant, Easy maintenance"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Golden Steel Cabin Series",
+      "name_ar": "مجموعة كبائن الستيل الذهبي",
+      "slug": "golden-steel-cabin-series",
+      "tagline_en": "Unparalleled luxury and elegance for upscale buildings",
+      "tagline_ar": "فخامة وأناقة لا تضاهى للمباني الراقية",
+      "overview_en": "Unparalleled luxury and elegance for upscale buildings. Models: WM-22550, WM-22551, WM-00202. Features luxurious finish and custom engravings.",
+      "overview_ar": "فخامة وأناقة لا تضاهى للمباني الراقية. الموديلات: WM-22550, WM-22551, WM-00202. يتميز بتشطيب فاخر ونقوش مخصصة.",
+      "key_benefits": [
+        "Luxurious finish",
+        "Custom engravings",
+        "Durable construction",
+        "Premium appearance",
+        "Multiple model options",
+        "Ideal for upscale buildings"
+      ],
+      "category_slug": "elevator-cabins",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "golden-steel-cabin-series",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Cabin",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "models": "WM-22550, WM-22551, WM-00202",
+          "material": "Golden Steel",
+          "features": "Luxurious finish, Custom engravings"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Panoramic Glass Cabin",
+      "name_ar": "الكبينة البانورامية الزجاجية",
+      "slug": "panoramic-glass-cabin",
+      "tagline_en": "A blend of elegance and technology, offering exceptional views",
+      "tagline_ar": "مزيج من الأناقة والتقنية، توفر رؤية استثنائية",
+      "overview_en": "A blend of elegance and technology, offering exceptional views. Available in spherical or square designs for a premium elevator experience.",
+      "overview_ar": "مزيج من الأناقة والتقنية، توفر رؤية استثنائية للمناظر المحيطة. متوفرة بتصاميم كروية أو مربعة لتجربة مصعد متميزة.",
+      "key_benefits": [
+        "Transparent glass walls",
+        "Spherical or Square designs",
+        "Premium experience",
+        "Exceptional views",
+        "Modern and elegant",
+        "Ideal for luxury buildings"
+      ],
+      "category_slug": "elevator-cabins",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "panoramic-glass-cabin",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Cabin",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "material": "Glass",
+          "designs": "Spherical or Square",
+          "features": "Transparent glass walls, Premium experience"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "MONA 320 Gearless Motor",
+      "name_ar": "محرك MONA 320",
+      "slug": "mona-320",
+      "tagline_en": "General purpose gearless motor, highly reliable",
+      "tagline_ar": "محرك بدون تروس للأغراض العامة، عالي الموثوقية",
+      "overview_en": "General purpose gearless motor, highly reliable. Designed for various elevator applications with proven performance and durability.",
+      "overview_ar": "محرك بدون تروس للأغراض العامة، عالي الموثوقية. مصمم لتطبيقات المصاعد المختلفة مع أداء مثبت ومتانة.",
+      "key_benefits": [
+        "General purpose design",
+        "Highly reliable",
+        "Voltage: 380V",
+        "Sheave: 320 MM",
+        "Ratio: 2:1",
+        "Duty: S5-40%"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "mona-drive",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "mona-320",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Gearless",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "voltage": "380V",
+          "sheave": "320 MM",
+          "ratio": "2:1",
+          "duty": "S5-40%",
+          "origin": "China"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "SICOR SV110 Geared Motor",
+      "name_ar": "محرك سيكور SV110 بتروس",
+      "slug": "sicor-sv110",
+      "tagline_en": "Geared motor with integrated cooling fan for high performance",
+      "tagline_ar": "محرك بتروس مع مروحة تبريد مدمجة لأداء عالي",
+      "overview_en": "Geared motor with integrated cooling fan for high performance. Features IP54 protection and wide voltage range for versatile applications.",
+      "overview_ar": "محرك بتروس مع مروحة تبريد مدمجة لأداء عالي. يتميز بحماية IP54 ونطاق جهد واسع للتطبيقات المتنوعة.",
+      "key_benefits": [
+        "Integrated cooling fan",
+        "High performance",
+        "Voltage: 220-400V",
+        "IP54 protection",
+        "Cooling included",
+        "Italian quality"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "sicor",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "sicor-sv110",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Geared",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "voltage": "220-400V",
+          "protection": "IP54",
+          "cooling": "Included",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "MONTANARI M75 Geared Motor",
+      "name_ar": "محرك مونتاناري M75 بتروس",
+      "slug": "montanari-m75",
+      "tagline_en": "Industrial grade geared motor",
+      "tagline_ar": "محرك بتروس من الدرجة الصناعية",
+      "overview_en": "Industrial grade geared motor. Designed for demanding applications requiring robust performance and reliability.",
+      "overview_ar": "محرك بتروس من الدرجة الصناعية. مصمم للتطبيقات المتطلبة التي تحتاج إلى أداء قوي وموثوقية.",
+      "key_benefits": [
+        "Industrial grade",
+        "Robust performance",
+        "Oil capacity: 2.8 Liters",
+        "Industrial oil type",
+        "Reliable and durable",
+        "Italian quality"
+      ],
+      "category_slug": "elevator-motors",
+      "brand_slug": "montanari",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "montanari-m75",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Motor",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": "Geared",
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "oil_capacity": "2.8 Liters",
+          "oil_type": "Industrial",
+          "origin": "Italy"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Mikrolift ML25E Control Board",
+      "name_ar": "لوحة تحكم مايكروليفت ML25E",
+      "slug": "mikrolift-ml25e",
+      "tagline_en": "Designed for dual-speed elevators, compliant with EN 81-1 A3",
+      "tagline_ar": "مصممة للمصاعد ثنائية السرعة، متوافقة مع معايير EN 81-1 A3",
+      "overview_en": "Designed for dual-speed elevators, compliant with EN 81-1 A3. Features dual automatic door support for enhanced functionality.",
+      "overview_ar": "مصممة للمصاعد ثنائية السرعة، متوافقة مع معايير EN 81-1 A3. تتميز بدعم الأبواب الأوتوماتيكية المزدوجة لتحسين الوظائف.",
+      "key_benefits": [
+        "Dual-speed elevator support",
+        "EN 81-1 A3 compliant",
+        "Dual automatic door support",
+        "Turkish quality",
+        "Reliable control system",
+        "Easy integration"
+      ],
+      "category_slug": "control-systems",
+      "brand_slug": "mikrolift",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "mikrolift-ml25e",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Control System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "origin": "Turkey",
+          "features": "Dual automatic door support",
+          "compliance": "EN 81-1 A3"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Vega VEG2000 Main Board",
+      "name_ar": "اللوحة الرئيسية فيغا VEG2000",
+      "slug": "vega-veg2000",
+      "tagline_en": "Primary control unit regulating all operational functions",
+      "tagline_ar": "وحدة التحكم الرئيسية لتنظيم جميع الوظائف التشغيلية",
+      "overview_en": "Primary control unit regulating all operational functions. The main board coordinates all elevator operations ensuring smooth and efficient performance.",
+      "overview_ar": "وحدة التحكم الرئيسية لتنظيم جميع الوظائف التشغيلية. تنسق اللوحة الرئيسية جميع عمليات المصعد لضمان أداء سلس وفعال.",
+      "key_benefits": [
+        "Primary control unit",
+        "Regulates all operational functions",
+        "Coordinates elevator operations",
+        "Smooth and efficient performance",
+        "Italian quality",
+        "Reliable and durable"
+      ],
+      "category_slug": "control-systems",
+      "brand_slug": "vega",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "vega-veg2000",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Control System",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "origin": "Italy",
+          "function": "Primary control unit"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Natural Wood Cabin Series",
+      "name_ar": "الكبائن الخشبية",
+      "slug": "natural-wood-cabin-series",
+      "tagline_en": "Warmth of nature with classic luxury",
+      "tagline_ar": "دفء الطبيعة مع الفخامة الكلاسيكية",
+      "overview_en": "Warmth of nature with classic luxury. Natural wood cabin series featuring elegant designs that combine natural beauty with sophisticated craftsmanship. Models: WM-03005, WM-03006, WM-01903, WM-15002, WM-00304, WM-15101.",
+      "overview_ar": "دفء الطبيعة مع الفخامة الكلاسيكية. مجموعة كبائن خشبية طبيعية تتميز بتصاميم أنيقة تجمع بين الجمال الطبيعي والحرفية المتطورة. الموديلات: WM-03005, WM-03006, WM-01903, WM-15002, WM-00304, WM-15101.",
+      "key_benefits": [
+        "Natural wood materials",
+        "Classic luxury design",
+        "Elegant craftsmanship",
+        "Warm and inviting atmosphere",
+        "Multiple model options",
+        "Premium finish"
+      ],
+      "category_slug": "elevator-cabins",
+      "brand_slug": "white-meteors",
+      "is_featured": true,
+      "status": "published",
+      "images_folder": "natural-wood-cabin-series",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Cabin",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "models": "WM-03005, WM-03006, WM-01903, WM-15002, WM-00304, WM-15101",
+          "material": "Natural Wood",
+          "features": "Classic luxury, Elegant craftsmanship"
+        }
+      },
+      "documents": []
+    },
+    {
+      "name_en": "Diverse Materials Cabin Series",
+      "name_ar": "مواد متنوعة",
+      "slug": "diverse-materials-cabin-series",
+      "tagline_en": "Innovative designs with various finishes",
+      "tagline_ar": "تصاميم مبتكرة (حفر، ضرب رملي، طباعة)",
+      "overview_en": "Innovative designs with various finishes including engraving, sandblasting, and printing. Unique cabin series offering creative solutions for modern buildings. Models: WM-01901, WM-09306, WM-08705, WM-05904, WM-02703, WM-02602.",
+      "overview_ar": "تصاميم مبتكرة (حفر، ضرب رملي، طباعة). مجموعة كبائن فريدة تقدم حلولاً إبداعية للمباني الحديثة. الموديلات: WM-01901, WM-09306, WM-08705, WM-05904, WM-02703, WM-02602.",
+      "key_benefits": [
+        "Innovative designs",
+        "Various finishes available",
+        "Engraving, sandblasting, printing options",
+        "Creative solutions",
+        "Modern appearance",
+        "Multiple model options"
+      ],
+      "category_slug": "elevator-cabins",
+      "brand_slug": "white-meteors",
+      "is_featured": false,
+      "status": "published",
+      "images_folder": "diverse-materials-cabin-series",
+      "main_image": "main.jpg",
+      "gallery_images": [],
+      "images_360": [],
+      "specifications": {
+        "product_type": "Cabin",
+        "capacity_kg": null,
+        "num_people": null,
+        "max_speed_mps": null,
+        "max_travel_m": null,
+        "motor_type": null,
+        "pit_depth_mm": null,
+        "headroom_mm": null,
+        "room_size": null,
+        "notes": {
+          "models": "WM-01901, WM-09306, WM-08705, WM-05904, WM-02703, WM-02602",
+          "material": "Diverse Materials",
+          "features": "Engraving, Sandblasting, Printing"
+        }
+      },
+      "documents": []
+    }
+  ],
+  "company_profile": {
+    "about_us": {
+      "title_en": "About White Meteors",
+      "title_ar": "عن مؤسسة الشهب البيضاء",
+      "founded_year": 2015,
+      "location": "Kingdom of Saudi Arabia",
+      "content_en": "Founded in 2015 in the Kingdom of Saudi Arabia, White Meteors Establishment specializes in elevator services. Our mission is to provide our clients with the highest quality elevators at competitive prices while maintaining the highest standards of safety and comfort. We employ advanced methodologies in project analysis and the evaluation of available alternatives, ensuring the selection of the most appropriate solutions to meet both site requirements and customer preferences.",
+      "content_ar": "تأسست مؤسسة الشهب البيضاء في المملكة العربية السعودية عام 2015، وهي متخصصة في خدمات المصاعد. تكمن مهمتنا في تقديم أعلى جودة من المصاعد لعملائنا بأسعار تنافسية مع الحفاظ على أعلى معايير السلامة والراحة. نستخدم منهجيات متقدمة في تحليل المشاريع وتقييم البدائل المتاحة، مما يضمن اختيار الحلول الأكثر ملاءمة لتلبية متطلبات الموقع وتفضيلات العملاء."
+    },
+    "ceo_message": {
+      "title_en": "Message from the CEO",
+      "title_ar": "رسالة المدير التنفيذي",
+      "quote_en": "We believe that excellence is the foundation of success.",
+      "quote_ar": "نؤمن أن التميز هو أساس النجاح.",
+      "content_en": "Since our founding in 2015, our primary goal has been to provide innovative elevator solutions that align with the latest technologies. We are committed to delivering the best products and services to our clients, ensuring the highest levels of safety and comfort. Our mission is to fulfill your aspirations and shape the future of vertical transportation in innovative and secure ways.",
+      "content_ar": "منذ تأسيسنا في عام 2015، كان هدفنا الرئيسي هو تقديم حلول مبتكرة في مجال المصاعد تتماشى مع أحدث التقنيات. نحن ملتزمون بتقديم أفضل المنتجات والخدمات لعملائنا مع ضمان أعلى مستويات الأمان والراحة. مهمتنا هي تحقيق تطلعاتكم ورسم ملامح مستقبل النقل العمودي بطرق مبتكرة وآمنة."
+    },
+    "vision_mission": {
+      "vision_en": "To shape the future of vertical transportation in innovative and secure ways.",
+      "vision_ar": "رسم ملامح مستقبل النقل العمودي بطرق مبتكرة وآمنة.",
+      "mission_en": "Provide highest quality elevators at competitive prices with highest safety standards.",
+      "mission_ar": "تقديم أعلى جودة من المصاعد بأسعار تنافسية مع الحفاظ على أعلى معايير السلامة."
+    },
+    "company_info": {
+      "name_en": "White Meteors Elevators Est.",
+      "name_ar": "مؤسسة الشهب البيضاء للمصاعد",
+      "established": 2015,
+      "cr_number": "1010589434",
+      "vat_number": "310026721600003",
+      "address_ar": "المملكة العربية السعودية - الرياض - حي الأندلس - شارع خالد بن الوليد - تقاطع آل مفيرج",
+      "address_en": "Kingdom of Saudi Arabia - Riyadh - Al-Andalus District - Khalid Ibn Al-Waleed Street - Intersection with Al-Mufairi",
+      "po_box": "13213",
+      "reference_code": "RFRA7854-13213",
+      "contacts": {
+        "phone_sales": "+966 59 998 3855",
+        "phone_support": "+966 55 526 5011",
+        "phone_general": "+966 59 124 4103",
+        "email_info": "INFO@WMELEVATORS.COM",
+        "email_sales": "SALES@WMELEVATORS.COM",
+        "email_support": "SUPPORT@WMELEVATORS.COM",
+        "website": "WMELEVATORS.COM"
+      }
+    },
+    "clients_and_partners": [
+      {
+        "name_ar": "أرتار",
+        "name_en": "ARTAR"
+      },
+      {
+        "name_ar": "صلة",
+        "name_en": "Sela"
+      },
+      {
+        "name_ar": "شركة عبد الرحمن سعد الراشد وأولاده",
+        "name_en": "Abdul Rahman Saad AlRashid & Sons Co"
+      },
+      {
+        "name_ar": "مدينة الملك سعود الطبية",
+        "name_en": "King Saud Medical City"
+      },
+      {
+        "name_ar": "الماجدية ريزدنس",
+        "name_en": "Almajdiah Residence"
+      },
+      {
+        "name_ar": "المركز التخصصي الطبي",
+        "name_en": "Specialized Medical Center (SMC)"
+      },
+      {
+        "name_ar": "مدارس أضواء الهداية",
+        "name_en": "Adhwaa Al-Hedaya Schools"
+      },
+      {
+        "name_ar": "عبد اللطيف جميل",
+        "name_en": "Abdul Latif Jameel"
+      },
+      {
+        "name_ar": "مطاعم الرومانسية",
+        "name_en": "Al Romansiah"
+      },
+      {
+        "name_ar": "ريدان",
+        "name_en": "Raydan"
+      },
+      {
+        "name_ar": "هزاز مول",
+        "name_en": "Hazzaz Mall"
+      }
+    ]
+  },
+  "why_choose_us": [
+    {
+      "title_en": "Advanced Analysis",
+      "title_ar": "التحليل المتقدم للمشاريع",
+      "description_en": "We employ advanced methodologies to analyze project requirements and evaluate alternatives to find the perfect fit.",
+      "description_ar": "نستخدم منهجيات متقدمة لتحليل متطلبات المشروع وتقييم البدائل للوصول إلى الحل الأمثل."
+    },
+    {
+      "title_en": "Safety First",
+      "title_ar": "السلامة أولاً",
+      "description_en": "Committed to the highest safety standards with advanced emergency systems and sensors.",
+      "description_ar": "ملتزمون بأعلى معايير السلامة مع أنظمة طوارئ متقدمة ومستشعرات ذكية."
+    },
+    {
+      "title_en": "Custom Design",
+      "title_ar": "تصاميم مخصصة",
+      "description_en": "Limitless design options using diverse materials like wood, steel, and marble alternatives.",
+      "description_ar": "خيارات تصميم لا حصر لها باستخدام مواد متنوعة مثل الخشب، الستيل، وبدائل الرخام."
+    },
+    {
+      "title_en": "Long-Term Partnership",
+      "title_ar": "شراكة طويلة الأمد",
+      "description_en": "We offer extended warranties up to 10 years and comprehensive maintenance plans.",
+      "description_ar": "نقدم ضمانات ممتدة تصل إلى 10 سنوات وخطط صيانة شاملة."
+    }
+  ],
+  "knowledge_base": {
+    "description": "Educational content for the website to help customers choose.",
+    "articles": [
+      {
+        "topic_slug": "traction-vs-hydraulic",
+        "title_en": "Traction vs. Hydraulic Elevators",
+        "title_ar": "الفرق بين المصاعد الجرية والهيدروليكية",
+        "content_en": "Traction elevators operate via a pulley system using steel ropes and counterweights, making them energy efficient. Hydraulic elevators use pistons from below and are suitable for low-rise buildings but consume more energy. Modern markets prefer Traction (MRL) for efficiency.",
+        "content_ar": "تعمل المصاعد الجرية عبر نظام بكرة وحبال فولاذية وموازنة للوزن، مما يجعلها موفرة للطاقة. المصاعد الهيدروليكية تستخدم مكابس من الأسفل وتناسب المباني المنخفضة لكنها تستهلك طاقة أكثر. السوق الحديث يفضل المصاعد الجرية (MRL) لكفاءتها."
+      },
+      {
+        "topic_slug": "benefits-of-mrl",
+        "title_en": "Why Choose Machine Room-Less (MRL)?",
+        "title_ar": "لماذا تختار مصاعد بدون غرفة ماكينة (MRL)؟",
+        "content_en": "MRL elevators save floor space and reduce energy consumption by more than 33% compared to geared elevators. They require no machine room, operate with low noise, and offer enhanced design flexibility.",
+        "content_ar": "توفر مصاعد MRL مساحة الأرضية وتقلل استهلاك الطاقة بأكثر من 33% مقارنة بالمصاعد التقليدية. لا تتطلب غرفة ماكينة، تعمل بضوضاء منخفضة، وتوفر مرونة عالية في التصميم."
+      },
+      {
+        "topic_slug": "outdoor-elevators",
+        "title_en": "Outdoor Elevators: A Solution for Existing Buildings",
+        "title_ar": "المصاعد الخارجية: الحل للمباني القائمة",
+        "content_en": "Installed on exterior walls, these elevators don't require major interior structural changes. They provide privacy for upper floors (villas) and are built with weather-resistant materials.",
+        "content_ar": "يتم تركيبها على الجدران الخارجية ولا تتطلب تعديلات هيكلية داخلية كبيرة. توفر الخصوصية للطوابق العلوية (خاصة في الفلل) ومصنوعة من مواد مقاومة للعوامل الجوية."
+      }
+    ]
+  },
+  "service_page_content": {
+    "maintenance_intro": {
+      "heading_en": "Maintenance & Warranty Services",
+      "heading_ar": "خدمات الصيانة والضمان",
+      "text_en": "We recognize that regular maintenance is essential to ensuring elevators operate at peak efficiency. Our programs minimize breakdowns through preventive, corrective, and emergency maintenance.",
+      "text_ar": "ندرك أن الصيانة الدورية أساسية لضمان عمل المصاعد بأقصى كفاءة. برامجنا تقلل الأعطال من خلال الصيانة الوقائية، التصحيحية، والطارئة."
+    },
+    "maintenance_types": [
+      {
+        "type_en": "Preventive Maintenance",
+        "type_ar": "الصيانة الوقائية",
+        "description_en": "Periodic inspection of mechanical and electrical components to prevent malfunctions before they occur.",
+        "description_ar": "فحص دوري للمكونات الميكانيكية والكهربائية لمنع الأعطال قبل حدوثها."
+      },
+      {
+        "type_en": "Corrective Maintenance",
+        "type_ar": "الصيانة التصحيحية",
+        "description_en": "Diagnosing and repairing issues quickly and efficiently using the latest equipment.",
+        "description_ar": "تشخيص وإصلاح الأعطال بسرعة وكفاءة باستخدام أحدث المعدات."
+      },
+      {
+        "type_en": "Emergency Maintenance",
+        "type_ar": "الصيانة الطارئة",
+        "description_en": "24/7 emergency services with a team of specialized engineers and technicians for swift response.",
+        "description_ar": "خدمة طوارئ 24/7 مع فريق استجابة سريع من المهندسين والفنيين المتخصصين."
+      }
+    ],
+    "warranty": {
+      "title_en": "Extended Warranty Up to 10 Years",
+      "title_ar": "الضمان الممتد حتى 10 سنوات",
+      "description_en": "10-year warranty on elevators, contingent on annual maintenance contract renewal, covering essential components and ensuring high-quality performance.",
+      "description_ar": "ضمان يصل إلى 10 سنوات بشرط تجديد عقد الصيانة السنوي، يغطي المكونات الأساسية ويضمن أداء عالي الجودة."
+    },
+    "features": [
+      {
+        "title_en": "24/7 Emergency Response",
+        "title_ar": "استجابة طارئة على مدار 24 ساعة"
+      },
+      {
+        "title_en": "Genuine Spare Parts",
+        "title_ar": "استخدام قطع غيار أصلية"
+      },
+      {
+        "title_en": "Detailed Reporting",
+        "title_ar": "تقارير مفصلة بعد كل زيارة"
+      },
+      {
+        "title_en": "Expert Team",
+        "title_ar": "فريق متخصص"
+      },
+      {
+        "title_en": "Fast Response",
+        "title_ar": "سرعة الاستجابة"
+      }
+    ]
+  },
+  "features_and_addons": [
+    {
+      "name_en": "Floor Lock System",
+      "name_ar": "نظام قفل الطوابق",
+      "description_en": "Restricts access to specific floors via RFID card or password.",
+      "description_ar": "تقييد الوصول لطوابق معينة عبر بطاقة RFID أو كلمة مرور.",
+      "icon": "lock"
+    },
+    {
+      "name_en": "Multilingual Voice Announcer",
+      "name_ar": "نظام الإعلان الصوتي متعدد اللغات",
+      "description_en": "Announces floor numbers and directions to enhance usability.",
+      "description_ar": "ينطق رقم الطابق والاتجاه لتعزيز سهولة الاستخدام.",
+      "icon": "voice"
+    },
+    {
+      "name_en": "ARD (Automatic Rescue Device)",
+      "name_ar": "نظام الإنقاذ الأوتوماتيكي",
+      "description_en": "Delivers the elevator to the nearest floor and opens the door during power outages.",
+      "description_ar": "يوصل المصعد لأقرب طابق ويفتح الباب عند انقطاع الكهرباء.",
+      "icon": "battery"
+    },
+    {
+      "name_en": "Overload Sensors",
+      "name_ar": "حساسات الوزن الزائد",
+      "description_en": "Prevent elevator movement when load exceeds the allowed limit.",
+      "description_ar": "تمنع تحرك المصعد عند تجاوز الحمولة المسموحة.",
+      "icon": "weight"
+    },
+    {
+      "name_en": "Smoke and Fire Detection",
+      "name_ar": "كشف الدخان والحرائق",
+      "description_en": "Requires prior site preparation for system integration.",
+      "description_ar": "يتطلب تحضير موقع مسبق لتكامل النظام.",
+      "icon": "fire"
+    },
+    {
+      "name_en": "Elevator Surveillance Camera",
+      "name_ar": "كاميرا مراقبة المصعد",
+      "description_en": "Needs pre-installed wiring and communication lines.",
+      "description_ar": "تحتاج إلى أسلاك وخطوط اتصال مثبتة مسبقاً.",
+      "icon": "camera"
+    },
+    {
+      "name_en": "Intercom System",
+      "name_ar": "نظام الاتصال الداخلي",
+      "description_en": "Enables direct communication with the control room or maintenance team in emergencies.",
+      "description_ar": "يتيح الاتصال المباشر بغرفة التحكم أو فريق الصيانة في حالات الطوارئ.",
+      "icon": "intercom"
+    }
+  ],
+  "detailed_specifications_table": [
+    {
+      "load_kg": 480,
+      "usage": "Residential",
+      "capacity_persons": 6,
+      "speed_m_s": "0.5 - 1.0",
+      "cabin_dimensions_mm": "1250 x 1000",
+      "door_opening_mm": "700 or 800",
+      "shaft_dimensions_mm": "1600 x 1450",
+      "door_type": "Manual or Telescopic"
+    },
+    {
+      "load_kg": 630,
+      "usage": "Residential / Light Commercial",
+      "capacity_persons": 8,
+      "speed_m_s": "1.0 - 1.5",
+      "cabin_dimensions_mm": "1400 x 1100",
+      "door_opening_mm": "800 or 900",
+      "shaft_dimensions_mm": "1600 x 1650",
+      "door_type": "Central or Telescopic"
+    },
+    {
+      "load_kg": 800,
+      "usage": "Residential / Commercial",
+      "capacity_persons": 10,
+      "speed_m_s": "1.0 - 1.5",
+      "cabin_dimensions_mm": "1400 x 1350",
+      "door_opening_mm": "800 or 900",
+      "shaft_dimensions_mm": "1900 x 1700",
+      "door_type": "Central or Telescopic"
+    },
+    {
+      "load_kg": 1000,
+      "usage": "Commercial / Small Warehouses",
+      "capacity_persons": 13,
+      "speed_m_s": "1.0 - 1.75",
+      "cabin_dimensions_mm": "1600 x 1400",
+      "door_opening_mm": "900 or 1000",
+      "shaft_dimensions_mm": "2100 x 1900",
+      "door_type": "Central or Telescopic"
+    },
+    {
+      "load_kg": 1500,
+      "usage": "Hospitals / Hotels",
+      "capacity_persons": 20,
+      "speed_m_s": "1.0 - 1.75",
+      "cabin_dimensions_mm": "1800 x 1600",
+      "door_opening_mm": "1000 or 1100",
+      "shaft_dimensions_mm": "2400 x 2300",
+      "door_type": "Central or Telescopic"
+    },
+    {
+      "load_kg": 2000,
+      "usage": "Hospitals / Warehouses",
+      "capacity_persons": 26,
+      "speed_m_s": "1.0 - 2.0",
+      "cabin_dimensions_mm": "2000 x 1800",
+      "door_opening_mm": "1100 or 1200",
+      "shaft_dimensions_mm": "2600 x 2500",
+      "door_type": "Central or Telescopic"
+    }
+  ],
+  "door_detailed_specifications": [
+    {
+      "plan_code": "A",
+      "type_en": "Center Opening Automatic Door",
+      "type_ar": "باب أوتوماتيكي بفتح مركزي",
+      "usage_ar": "الفلل الخاصة، المباني التجارية، المستشفيات",
+      "mechanism_ar": "يفتح من المنتصف باتجاهين عبر مشغل كهربائي",
+      "opening_speed": "1.0 - 1.5 m/s",
+      "dimensions": [
+        {
+          "door_size_mm": 700,
+          "frame_mm": "120x2300",
+          "shaft_mm": "1700x1200",
+          "cabin_mm": "1300x1100",
+          "usage": "Villas"
+        },
+        {
+          "door_size_mm": 800,
+          "frame_mm": "120x2300",
+          "shaft_mm": "1900x1200",
+          "cabin_mm": "1500x1100",
+          "usage": "Residential/Commercial"
+        },
+        {
+          "door_size_mm": 900,
+          "frame_mm": "120x2300",
+          "shaft_mm": "2100x1200",
+          "cabin_mm": "1700x1100",
+          "usage": "Residential/Commercial"
+        },
+        {
+          "door_size_mm": 1000,
+          "frame_mm": "120x2300",
+          "shaft_mm": "2300x1200",
+          "cabin_mm": "1900x1100",
+          "usage": "Hospitals/Malls"
+        }
+      ]
+    },
+    {
+      "plan_code": "B",
+      "type_en": "Side Opening Automatic Door",
+      "type_ar": "باب أوتوماتيكي بفتح جانبي",
+      "usage_ar": "المباني السكنية والمساحات الضيقة",
+      "mechanism_ar": "يفتح لجانب واحد، يتطلب مساحة بئر أقل",
+      "opening_speed": "0.8 - 1.2 m/s",
+      "dimensions": [
+        {
+          "door_size_mm": 700,
+          "frame_mm": "120x2300",
+          "shaft_mm": "1350x900",
+          "cabin_mm": "950x750",
+          "usage": "Villas"
+        },
+        {
+          "door_size_mm": 800,
+          "frame_mm": "120x2300",
+          "shaft_mm": "1500x900",
+          "cabin_mm": "1100x750",
+          "usage": "Residential"
+        }
+      ]
+    },
+    {
+      "plan_code": "C",
+      "type_en": "Semi-Automatic Door",
+      "type_ar": "باب نصف أوتوماتيكي",
+      "usage_ar": "المباني السكنية ذات الاستخدام المتوسط",
+      "mechanism_ar": "يفتح يدوياً ويغلق تلقائياً عبر زنبرك",
+      "opening_speed": "0.5 - 0.8 m/s",
+      "dimensions": [
+        {
+          "door_size_mm": 800,
+          "frame_mm": "100x2000",
+          "shaft_mm": "1000x1000",
+          "cabin_mm": "800x600",
+          "usage": "Residential"
+        }
+      ]
+    }
+  ],
+  "cabin_designs": [
+    {
+      "series_en": "Modern Steel",
+      "series_ar": "الستيل العصري",
+      "description_ar": "مقاوم للصدأ، صيانة سهلة، تصاميم عملية.",
+      "models": ["WM-00115", "WM-00116", "WM-00117", "WM-00118", "WM-00119", "WM-00120", "WM-00210", "WM-00211", "WM-00212"]
+    },
+    {
+      "series_en": "Golden Luxury",
+      "series_ar": "الستيل الذهبي الفاخر",
+      "description_ar": "لمسة من الفخامة للفنادق والمباني الراقية.",
+      "models": ["WM-22550", "WM-22551", "WM-22552", "WM-00202", "WM-00101", "WM-00303", "WM-00113", "WM-00114"]
+    },
+    {
+      "series_en": "Natural Wood",
+      "series_ar": "الكبائن الخشبية",
+      "description_ar": "دفء الطبيعة مع الفخامة الكلاسيكية.",
+      "models": ["WM-03005", "WM-03006", "WM-01903", "WM-15002", "WM-00304", "WM-15101"]
+    },
+    {
+      "series_en": "Diverse Materials",
+      "series_ar": "مواد متنوعة",
+      "description_ar": "تصاميم مبتكرة (حفر، ضرب رملي، طباعة).",
+      "models": ["WM-01901", "WM-09306", "WM-08705", "WM-05904", "WM-02703", "WM-02602"]
+    }
+  ],
+  "finishes_and_materials": {
+    "walls": [
+      {
+        "type": "Laminate",
+        "colors_en": ["Cotton White", "Cloud Grey", "Celestial Blue", "Hazelnut Br", "Mocha Br", "Shadow Grey"]
+      },
+      {
+        "type": "Stainless Steel",
+        "finishes_en": ["Brushed Silver", "Supermirror", "Blue Brushed", "Vibration Nano", "Bronze Brushed", "Prestige Gold Mirror"]
+      },
+      {
+        "type": "Textured",
+        "patterns_en": ["Stamped Steel", "Water Steel", "Mirror Etched Gold"]
+      }
+    ],
+    "floors": [
+      {
+        "type": "Marble & Plate",
+        "options_en": ["Grigio Imperiale", "Afyon Grey", "Travertine Polished", "Golden Spider", "Nero Marquina", "Alpine Green", "Calacatta Gold"]
+      }
+    ],
+    "ceilings": [
+      {
+        "style": "Spots",
+        "models_en": ["Round Spots", "Cube Spot"]
+      },
+      {
+        "style": "Indirect Lighting",
+        "models_en": ["Deco Ceiling", "Edge Light", "Backlight"]
+      },
+      {
+        "style": "Patterns",
+        "models_en": ["Line", "Bracket", "Dash Array"]
+      }
+    ]
+  }
+}

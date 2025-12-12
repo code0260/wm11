@@ -1,0 +1,749 @@
+/* =================================================================
+   GLOBAL STYLES FOR THE ABOUT US PAGE
+================================================================= */
+:root {
+    --wm-red: #A52A2A;
+    --wm-red-dark: #7A1F1F;
+    --wm-dark-gray: #212529;
+    --wm-body-text: #555;
+    --wm-light-gray: #f8f9fa;
+    --wm-white: #FFFFFF;
+    --wm-font: 'Jost', sans-serif;
+}
+
+body {
+    font-family: var(--wm-font);
+    background-color: var(--wm-white);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-family: var(--wm-font);
+    font-weight: 700;
+    font-size: 2.8rem;
+    color: var(--wm-dark-gray);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: var(--wm-body-text);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 60px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* =================================================================
+   1. HERO SECTION (CORRECTED)
+================================================================= */
+.about-hero-section {
+    position: relative;
+    /* مهم للطبقة اللونية */
+    padding: 120px 0;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: var(--wm-white);
+    background-color: var(--wm-dark-gray);
+    /* لون احتياطي في حال لم تحمل الصورة */
+}
+
+/* هذه الطبقة اللونية التي كانت مدمجة مع الصورة */
+.about-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+/* هذا يضمن ظهور المحتوى فوق الطبقة اللونية */
+.about-hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+
+.about-hero-section h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--wm-white);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.about-hero-section p {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 750px;
+    margin: 15px auto 0 auto;
+}
+
+/* =================================================================
+   2. OUR STORY SECTION
+================================================================= */
+.our-story-section .story-image {
+    border-radius: 8px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.our-story-section .story-content h2 {
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+.our-story-section .story-content p {
+    line-height: 1.8;
+    color: var(--wm-body-text);
+}
+
+/* =================================================================
+   3. MISSION & VISION SECTION
+================================================================= */
+.mission-vision-section {
+    background-color: var(--wm-light-gray);
+}
+
+.mission-vision-card {
+    padding: 40px;
+    background-color: var(--wm-white);
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    text-align: center;
+    height: 100%;
+}
+
+.mission-vision-card .icon {
+    font-size: 3rem;
+    color: var(--wm-red);
+    margin-bottom: 20px;
+}
+
+.mission-vision-card h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.mission-vision-card p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--wm-body-text);
+}
+
+/* =================================================================
+   4. GLOBAL REACH (STATS) SECTION - Updated Design
+================================================================= */
+.global-reach-section {
+    background-color: var(--wm-light-gray);
+}
+
+.global-reach-section .section-title {
+    color: var(--wm-dark-gray);
+}
+
+.global-reach-section .section-subtitle {
+    color: var(--wm-body-text);
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-item .stat-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--wm-red);
+    line-height: 1;
+}
+
+.stat-item .stat-title {
+    font-size: 1.1rem;
+    color: var(--wm-dark-gray);
+    margin-top: 10px;
+}
+
+/* =================================================================
+   5. FINAL CTA SECTION - Updated Design
+================================================================= */
+.cta-section-v2 {
+    position: relative;
+    padding: 120px 0;
+    text-align: center;
+    color: var(--wm-white);
+    min-height: 500px;
+    height: auto;
+    overflow: hidden;
+}
+
+.cta-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+.cta-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(165, 42, 42, 0.85);
+    /* Red overlay */
+    z-index: 2;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 3;
+}
+
+.cta-content .section-title,
+.cta-content .section-subtitle {
+    color: var(--wm-white);
+}
+
+.btn-cta {
+    background-color: var(--wm-white);
+    color: var(--wm-red);
+    padding: 14px 40px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-cta:hover {
+    background-color: #f0f0f0;
+    color: var(--wm-red-dark);
+}
+
+/* =================================================================
+   NEW: RESPONSIVE DESIGN ADJUSTMENTS
+================================================================= */
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 991px) {
+    .our-story-section .story-image {
+        margin-bottom: 30px;
+        /* إضافة مسافة أسفل الصورة عند ترتيبها فوق النص */
+        text-align: center;
+    }
+
+    .mission-vision-card {
+        margin-bottom: 30px;
+        /* إضافة مسافة بين بطاقات الرؤية والرسالة */
+    }
+}
+
+/* Small devices (phones, less than 768px) */
+@media (max-width: 767px) {
+    .section-padding {
+        padding: 40px 0;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 30px;
+        padding: 0 15px;
+        line-height: 1.6;
+    }
+
+    /* --- Hero Section --- */
+    .about-hero-section {
+        padding: 60px 0;
+    }
+
+    .about-hero-section h1 {
+        font-size: 2.2rem;
+        line-height: 1.3;
+        padding: 0 15px;
+    }
+
+    .about-hero-section p {
+        font-size: 1rem;
+        padding: 0 15px;
+        line-height: 1.6;
+    }
+
+    /* --- Our Story Section --- */
+    .our-story-section {
+        padding: 40px 0;
+    }
+
+    .our-story-section .story-image {
+        margin-bottom: 25px;
+        border-radius: 12px;
+    }
+
+    .our-story-section .story-content {
+        text-align: center;
+    }
+
+    .our-story-section .story-content h2 {
+        font-size: 1.7rem;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+
+    .our-story-section .story-content p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 15px;
+    }
+
+    /* --- Mission & Vision Section --- */
+    .mission-vision-section {
+        padding: 40px 0;
+    }
+
+    .mission-vision-card {
+        padding: 25px 20px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+    }
+
+    .mission-vision-card .icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+
+    .mission-vision-card h3 {
+        font-size: 1.4rem;
+        margin-bottom: 12px;
+    }
+
+    .mission-vision-card p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    /* --- Stats Section --- */
+    .global-reach-section {
+        padding: 40px 0;
+    }
+
+    .stat-item {
+        margin-bottom: 30px;
+    }
+
+    .stat-item .stat-number {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+
+    .stat-item .stat-title {
+        font-size: 1rem;
+        margin-top: 8px;
+    }
+
+    .global-reach-section .row .col-lg-4:last-child .stat-item {
+        margin-bottom: 0;
+    }
+
+    /* --- Final CTA Section --- */
+    .cta-section-v2 {
+        padding: 60px 0;
+        min-height: 400px;
+    }
+
+    .cta-content .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+
+    .cta-content .section-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+
+    .btn-cta {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra small devices (phones, 575px and down) */
+@media (max-width: 575px) {
+    .section-padding {
+        padding: 35px 0;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+    .about-hero-section {
+        padding: 50px 0;
+    }
+
+    .about-hero-section h1 {
+        font-size: 1.9rem;
+    }
+
+    .our-story-section .story-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .mission-vision-card {
+        padding: 20px 18px;
+    }
+
+    .mission-vision-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .stat-item .stat-number {
+        font-size: 2.2rem;
+    }
+
+    .cta-section-v2 {
+        padding: 50px 0;
+        min-height: 350px;
+    }
+
+    .cta-content .section-title {
+        font-size: 1.6rem;
+    }
+}
+
+/* =================================================================
+   COMPANY INFORMATION SECTION
+================================================================= */
+.company-info-section {
+    padding: 80px 0;
+}
+
+.company-info-card {
+    background: var(--wm-white);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    color: var(--wm-red);
+    margin-top: 5px;
+    flex-shrink: 0;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--wm-dark-gray);
+    font-size: 1rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.info-item p {
+    color: var(--wm-body-text);
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* =================================================================
+   CEO MESSAGE SECTION
+================================================================= */
+.ceo-message-section {
+    padding: 80px 0;
+}
+
+.ceo-message-card {
+    background: linear-gradient(135deg, var(--wm-red) 0%, var(--wm-red-dark) 100%);
+    border-radius: 20px;
+    padding: 50px 40px;
+    color: var(--wm-white);
+    text-align: center;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(165, 42, 42, 0.3);
+}
+
+.ceo-icon {
+    font-size: 3rem;
+    opacity: 0.3;
+    margin-bottom: 20px;
+}
+
+.ceo-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: var(--wm-white);
+}
+
+.ceo-message {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.95);
+    margin: 0;
+}
+
+/* =================================================================
+   CLIENTS & PARTNERS SECTION
+================================================================= */
+.clients-partners-section {
+    padding: 80px 0;
+}
+
+.client-category-card {
+    background: var(--wm-white);
+    border-radius: 15px;
+    padding: 35px 30px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.client-category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.category-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--wm-red) 0%, var(--wm-red-dark) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.category-icon i {
+    font-size: 1.8rem;
+    color: var(--wm-white);
+}
+
+.client-category-card h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--wm-dark-gray);
+    margin-bottom: 15px;
+}
+
+.client-category-card p {
+    color: var(--wm-body-text);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =================================================================
+   INTERNATIONAL PARTNERSHIPS SECTION
+================================================================= */
+.partners-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.partner-card {
+    background: var(--wm-white);
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    border: 2px solid transparent;
+}
+
+.partner-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--wm-red) 0%, var(--wm-red-dark) 100%);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.partner-card:hover::before {
+    transform: scaleX(1);
+}
+
+.partner-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(165, 42, 42, 0.2);
+    border-color: var(--wm-red);
+}
+
+.partner-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--wm-red) 0%, var(--wm-red-dark) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.partner-card:hover .partner-icon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 10px 30px rgba(165, 42, 42, 0.4);
+}
+
+.partner-icon i {
+    font-size: 2rem;
+    color: var(--wm-white);
+}
+
+.partner-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--wm-dark-gray);
+    margin-bottom: 15px;
+    line-height: 1.4;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.partner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    color: var(--wm-body-text);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.partner-card:hover .partner-badge {
+    background: linear-gradient(135deg, var(--wm-red) 0%, var(--wm-red-dark) 100%);
+    color: var(--wm-white);
+    transform: scale(1.05);
+}
+
+.partner-badge i {
+    font-size: 0.75rem;
+}
+
+/* =================================================================
+   RESPONSIVE DESIGN FOR NEW SECTIONS
+================================================================= */
+@media (max-width: 991px) {
+    .company-info-card {
+        padding: 30px 25px;
+    }
+
+    .ceo-message-card {
+        padding: 40px 30px;
+    }
+
+    .ceo-title {
+        font-size: 1.6rem;
+    }
+
+    .ceo-message {
+        font-size: 1rem;
+    }
+
+    .client-category-card {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .company-info-section,
+    .ceo-message-section,
+    .clients-partners-section,
+    .partners-section {
+        padding: 60px 0;
+    }
+
+    .company-info-card {
+        padding: 25px 20px;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .info-item i {
+        margin-top: 0;
+    }
+
+    .ceo-message-card {
+        padding: 30px 20px;
+    }
+
+    .ceo-title {
+        font-size: 1.4rem;
+    }
+
+    .ceo-message {
+        font-size: 0.95rem;
+    }
+
+    .partner-card {
+        padding: 30px 20px;
+    }
+
+    .partner-icon {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 20px;
+    }
+
+    .partner-icon i {
+        font-size: 1.8rem;
+    }
+
+    .partner-name {
+        font-size: 1rem;
+        min-height: 45px;
+    }
+
+    .partner-badge {
+        font-size: 0.8rem;
+        padding: 6px 14px;
+    }
+}
